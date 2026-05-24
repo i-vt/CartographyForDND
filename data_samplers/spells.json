@@ -1,0 +1,1598 @@
+[
+  {
+    "name": "A Distant Cry",
+    "description": "3rd-level Conjuration Range: Self Components: V, S, M Duration: Concentration, up to 1 hour You are surrounded by a haunting, voiceless voice from the Plane of Darkness that whispers cold secrets in your ears. For the duration of the spell you have disadvantage on Perception checks that rely on your sense of hearing; you deal an extra 2d6 cold damage to a target whenever you hit it with an attack; and you gain the benefit of half cover against any attack, spell or effect targeting you. At Higher Levels. When you cast this spell using a spell slot of 4th level, you can maintain your concentration on the spell for up to 8 hours. When you use a spell slot of 5th level or higher, you can maintain your concentration on the spell for up to 24 hours.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "conjuration",
+      "Components": "V, S, M",
+      "Damage Type": "cold",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Lion Banner Games",
+    "book": "HellWatch Infernal Oath 5e Compendium Expansion"
+  },
+  {
+    "name": "Abberate",
+    "description": "2nd-level transmutation Casting Time: 1 action Range: Self Components: V, S Duration: 1 minute This spell causes your anatomy to become fluid, constantly refreshing into new and more terrible shapes. For the duration, you do not take extra damage from critical hits. Additionally, your body adapts to threats as it warps. Immediately after you take damage while this spell is active, you can use your reaction to gain resistance to that damage type until this spell ends or until you use this ability again to gain resistance to a different damage type. This resistance doesn’t apply to the triggering damage.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 2,
+      "School": "transmutation",
+      "Expansion": 26275,
+      "Components": "V, S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Mage Hand Press",
+    "book": "Valda's Spire of Secrets"
+  },
+  {
+    "name": "Abduct",
+    "description": "7th-level conjuration Casting Time: 1 minute Range: 1 mile Components: V, S, M (a silver saucer) Duration: 1 hour This spell teleports a creature to your location. Choose a creature within range that is known to you as the target of this spell. An unwilling creature can make a Charisma saving throw to resist this effect. The target is placed at a location of your choice within 30 feet of you. You choose if the target is sitting, standing, prone, or bound with nearby restraints. At the end of the spell’s duration, you can choose whether the target remains at your location or is teleported back to the location from which it was abducted.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Charisma",
+      "Level": 7,
+      "School": "conjuration",
+      "Expansion": 26275,
+      "Components": "V, S, M",
+      "Casting Time": "1 minute",
+      "data-RangeAoe": "1 mile"
+    },
+    "publisher": "Mage Hand Press",
+    "book": "Valda's Spire of Secrets"
+  },
+  {
+    "name": "Aberrate",
+    "description": "2nd-level (hag) transmutation Casting Time: 3 minutes Range: 15 feet Components: V, S, M (large pregnant herbivore, such as an cow, horse, or ox, which is ritually killed) Duration: 24 hours This spell can only be cast in moonlight. A hag will cast this spell on two of her minions or slaves who must be restrained, willing, or otherwise forced to keep within five feet of the sacrifice during the duration of the casting of aberrate. A hag will sometimes cast this on a captive as a form of punishment or short-term curse, as was seen in the story of Prince Vilhelm “Drippy” whose womanizing and carousing convinced his third wife to make a deal with the hag Broomhill; she captured Vilhelm and turned him into a grotesque mix of human and boar for a day. When this spell is cast, two creatures no larger than Medium in size merge together to create a grotesque creature as hideous as it is violent and deadly. An example of a bugbear and ettercap transformed into a grotesque can be found in the bestiary. Any two Medium sized creatures can be turned into a grotesque by using the spell aberrate. Grotesque Statistics To create your own grotesque, choose the more powerful creature as the base creature, then combine their Str and Con bonus modifiers into a new ability (Str 15 and Str 13 have the bonuses +2 and +1. When combined you need a stat that gives a +3: either Str 16 or Str 17). Combine Con the same way and use the worst ability choice for Dex, Int, Wis, and Chr. Then take creative license with the rest. The combined creature should be +1 CR of whichever creature was strongest. The grotesque in the bestiary was created using these guidelines.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 2,
+      "School": "(hag) transmutation",
+      "Components": "V, S, M",
+      "Casting Time": "3 minutes",
+      "data-RangeAoe": "15 feet"
+    },
+    "publisher": "Cruor Games",
+    "book": "The Complete Hag"
+  },
+  {
+    "name": "Abeyed Discharge",
+    "description": "4th-level evocation Casting Time: 1 action Range: 120 feet Components: V, S Duration: Concentration, up to 1 minute You conjure an eruption of force in the future. Choose a point within range to be the center of the explosion, which can’t be detected. When your concentration on this spell ends, a 30-foot-radius sphere centered on the chosen point erupts with power. Each creature in the area must make a Constitution saving throw. A creature takes 5d8 force damage on a failed save, or half as much on a successful one. At Higher Levels. When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d8 for each slot level above 4th.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Constitution",
+      "Level": 4,
+      "School": "evocation",
+      "Components": "V, S",
+      "Damage Type": "force",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "120 feet"
+    },
+    "publisher": "Sterling Vermin Adventuring Co.",
+    "book": "The Ultimate Adventurer's Handbook"
+  },
+  {
+    "name": "Abhorrence",
+    "description": "You temporarily make a creature within range less appealing to others. The target makes a Wisdom saving throw against your spell. On a successful save, the spell is ineffective. On a failed save, the next time the creature makes a Charisma check before the spell ends, roll a d6 and subtract the result from the roll. The spell then ends.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 0,
+      "School": "Enchantment",
+      "Expansion": 5764,
+      "Components": "V, S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Abhorrence",
+    "description": "Enchantment Cantrip Casting Time: 1 action Range: 30 feet Components: V, S Duration: 1 minute You temporarily make a creature within range less appealing to others. The target makes a Wisdom saving throw against your spell. On a successful save, the spell is ineffective. On a failed save, the next time the creature makes a Charisma check before the spell ends, roll a d6 and subtract the result from the roll. The spell then ends.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 0,
+      "School": "enchantment",
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Abhorrent Apparition",
+    "description": "You imbue a terrifying visage onto a gourd and toss it ahead of you to a spot of your choosing within range. Each creature within 15 feet of that spot takes 6d8 psychic damage and becomes frightened of you for 1 minute; a successful Wisdom saving throw halves the damage and negates the fright. A creature frightened in this way repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. At Higher Levels. If you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d8 for each slot level above 4th.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 4,
+      "School": "Illusion",
+      "Expansion": 5764,
+      "Components": "M",
+      "Damage Type": "Psychic",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Abhorrent Apparition",
+    "description": "4th-Level Illusion Casting Time: 1 action Range: 60 feet Components: M (a gourd with a face carved on it) Duration: Instantaneous You imbue a terrifying visage onto a gourd and toss it ahead of you to a spot of your choosing within range. Each creature within 15 feet of that spot takes 6d8 psychic damage and becomes frightened of you for 1 minute; a successful Wisdom saving throw halves the damage and negates the fright. A creature frightened in this way repeats the saving throw at the end of each of its turns, ending the effect on itself on a success. At Higher Levels. If you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d8 for each slot level above 4th.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 4,
+      "School": "illusion",
+      "Components": "M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Abi-Dalzim's Horrid Wilting",
+    "description": "8th-Level Necromancy Casting Time : 1 action Rang e: 15 0 feet Components: V, S, M (a bit of sponge) Duration : Instantaneous You draw the moisture from every creature in a 30-foot cube centered on a point you choose within range. Each creature in that area must make a Constitution saving throw. Constructs and undead aren’t affected, and plants and water elementals make this saving throw with disadvantage. A creature takes 10d8 necrotic damage on a failed save, or half as much damage on a successful one.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Constitution",
+      "Level": 8,
+      "School": "necromancy",
+      "Components": "V, S, M",
+      "Damage Type": "necrotic",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "150 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Princes of the Apocalypse"
+  },
+  {
+    "name": "Abi-Dalzim’s Horrid Wilting",
+    "description": "8th-Level Necromancy Casting Time : 1 action Rang e: 150 feet Components: V, S, M (a bit of sponge) Duration : Instantaneous You draw the moisture from every creature in a 30-foot cube centered on a point you choose within range. Each creature in that area must make a Constitution saving throw. Constructs and undead aren’t affected, and plants and water elementals make this saving throw with disadvantage. A creature takes 12d8 necrotic damage on a failed save, or half as much damage on a successful one. Nonmagical plants in the area that aren’t creatures, such as trees and shrubs, wither and die instantly.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Constitution",
+      "Level": 8,
+      "School": "Necromancy",
+      "Components": "V S M",
+      "Damage Type": "Necrotic",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "150 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Xanathar's Guide to Everything"
+  },
+  {
+    "name": "Abrupt Hug",
+    "description": "You or the creature taking the Attack action can immediately make an unarmed strike. In addition to dealing damage with the unarmed strike, the target can grapple the creature it hit with the unarmed strike.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "transmutation",
+      "Components": "V",
+      "Casting Time": "1 reaction, which you take when you or a creature within 30 feet of you takes an Attack action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Tome of Heroes"
+  },
+  {
+    "name": "Absolute Command",
+    "description": "You can control a construct you have built with a challenge rating of 6 or less. You can manipulate objects with your construct as precisely as its construction allows, and you perceive its surroundings through its sensory inputs as if you inhabited its body. The construct uses the caster's Proficiency bonus (modified by the construct's Strength and Dexterity scores). You can use the manipulators of the construct to perform any number of skill-based tasks, using the construct's Strength and Dexterity modifiers when using skills based on those particular abilities. Your body remains immobile, as if paralyzed, for the duration of the spell. The construct must remain within 100 feet of you. If it moves beyond this distance, the spell immediately ends and the caster's mind returns to his body. At Higher Levels. When you cast this spell using higher-level spell slots, you may control a construct with a challenge rating 2 higher for each slot level you use above 4th. The construct’s range also increases by 10 feet for each slot level.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 4,
+      "School": "Transmutation (Clockwork)",
+      "Components": "V S M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Touch"
+    },
+    "publisher": "Kobold Press",
+    "book": "Midgard Heroes Handbook"
+  },
+  {
+    "name": "Absorb Elements",
+    "description": "1st-Level Abjuration Casting Time : 1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage Rang e: Self Components: S Duration : 1 round The spell captures some of the incoming energy, lessening its effect on you and storing it for your next melee attack. You have resistance to the triggering damage type until the start of your next turn. Also, the first time you hit with a melee attack on your next turn, the target takes an extra 1d6 damage of the triggering type, and the spell ends. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "Abjuration",
+      "Components": "S",
+      "Damage Type": "See text",
+      "Casting Time": "1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Xanathar's Guide to Everything"
+  },
+  {
+    "name": "Absorb Elements",
+    "description": "1st-Level Abjuration Casting Time : 1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage Rang e: Self Components: S Duration : 1 round The spell captures some of the incoming energy, lessening its effect on you and storing it for your next melee attack. You have resistance to the triggering damage type until the start of your next turn. Also, the first time you hit with a melee attack on your next turn, the target takes an extra 1d6 damage of the triggering type, and the spell ends. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "abjuration",
+      "Components": "S",
+      "Casting Time": "1 reaction, which you take when you take acid, cold, fire, lightning, or thunder damage"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Princes of the Apocalypse"
+  },
+  {
+    "name": "Absorb Light",
+    "description": "This spell was developed by a thieves’ guild in Heartforge, home of the Flamegazer Halflings. Their natural glow makes it hard for them to hide in the shadows, and this spell offers a solution to the problem. It can be used by other races, too, as long as the caster has a source of light. Any light emitted by one object the caster has on their body (or the body itself, if it emits light) is instantly suppressed. A torch’s flame still burns, and can set other items on fire, but it radiates no light anymore. Once per turn, as a bonus action, the caster can switch this effect on or off without ending the spell. If the spell has absorbed light for at least ten rounds (one minute), the caster can release this energy in one sudden flash as a bonus action. One target standing no more than five feet away has to succeed on a Constitution Saving Throw, or be blinded until the end of their next turn. Releasing the energy in this way instantly ends the spell.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "abjuration",
+      "Expansion": 17295,
+      "Components": "V, S, M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Braythe RPG",
+    "book": "Braythe - Shattered Realities"
+  },
+  {
+    "name": "Absorb Material",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Level": 4,
+      "School": "transmutation",
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Touch"
+    },
+    "publisher": "Dream Realm Storytellers",
+    "book": "Bloodpunk - A Guide to Tolia Campaign Setting"
+  },
+  {
+    "name": "Absorbing Field",
+    "description": "You cloak yourself in a protective field that absorbs incoming magic, rejuvenating your spell slots. When you are the target of a spell (including spells that affect multiple targets, but not area spells such as fireball), make an ability check using your spellcasting ability. The DC equals 10 + the spell’s level. On a successful check, the spell has no effect on you and is absorbed by the field. You regain a spell slot of the same level as the spell that was cast against you. If you have no expended spell slots of that level, you don’t regain a spell slot, but this spell remains in effect. Even if the spell manages to bypass the field, you gain advantage on your saving throw.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 6,
+      "School": "Abjuration",
+      "Expansion": 5764,
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Absorbing Field",
+    "description": "6th-Level Abjuration Casting Time: 1 action Range: Self Components: V, S Duration: Concentration, up to 1 minute You cloak yourself in a protective field that absorbs incoming magic, rejuvenating your spell slots. When you are the target of a spell (including spells that affect multiple targets, but not area spells such as fireball), make an ability check using your spellcasting ability. The DC equals 10 + the spell’s level. On a successful check, the spell has no effect on you and is absorbed by the field. You regain a spell slot of the same level as the spell that was cast against you. If you have no expended spell slots of that level, you don’t regain a spell slot, but this spell remains in effect. Even if the spell manages to bypass the field, you gain advantage on your saving throw.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Spellcasting",
+      "Level": 6,
+      "School": "abjuration",
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Absorption",
+    "description": "You touch a willing creature and create a thin energy field around their body that sheds no light. For the duration, that creature has resistance to one elemental damage type of your choice: acid, cold, fire, lightning, or thunder.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "Elemental",
+      "Expansion": 27051,
+      "Casting Time": "1 action"
+    },
+    "publisher": "Alligator Alley Entertainment",
+    "book": "Esper Genesis Core Manual"
+  },
+  {
+    "name": "Accelerate",
+    "description": "Choose up to three willing creatures within range, which can include you. For the duration of the spell, each target’s walking speed is doubled. Each target can also use a bonus action on each of its turns to take the Dash action, and it has advantage on Dexterity saving throws. At Higher Levels. When you cast this spell using a spell slot of 4th level or higher, you can affect one additional creature for each slot level above 3rd.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "Transmutation (temporal)",
+      "Expansion": 5764,
+      "Components": "V, S, M",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Accelerate",
+    "description": "3rd-Level Transmutation Casting Time: 1 action Range: Touch Components: V, S, M (a toy top) Duration: Concentration, up to 1 minute Choose up to three willing creatures within range, which can include you. For the duration of the spell, each target’s walking Speed is doubled. Each target can also use a bonus action on each of its turns to take the Dash action, and it has advantage on Dexterity saving throws. At Higher Levels. When you cast this spell using a spell slot of 4th level or higher, you can affect one additional creature for each slot level above 3rd.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "transmutation",
+      "Components": "V, S, M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Touch"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Accelerate Decelerate",
+    "description": "1st-level transmutation (chronomancy) Casting Time: 1 reaction, which you take when a creature you can see within 60 feet is hit with an attack Range: 60 feet Components: V, S, M (a drop of oil or a drop of molasses) Duration: Instantaneous This spell speeds up or slows down an attack the instant before it strikes, lessening or multiplying its force. Accelerate. Increase the damage the target takes by 1d6 + your spellcasting ability modifier. Decelerate. Reduce the damage the target takes by 1d6 + your spellcasting ability modifier (to a minimum of 0 damage). At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the change in damage increases by 1d6 for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "transmutation (chronomancy)",
+      "Expansion": 26275,
+      "Components": "V, S, M",
+      "Casting Time": "1 reaction",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Mage Hand Press",
+    "book": "Valda's Spire of Secrets"
+  },
+  {
+    "name": "Acceptance in the World",
+    "description": "Acceptance in the World Requirements: Level 11 Casting Time: 1 action Range: sight Duration: 2 hours Cost: 6 WP Cloaked in the mantle of the World’s Weave, the philosopher can fit in anywhere, making him or her the ultimate infiltrator. As long as he doesn’t give himself away by offensive action or thoughtless speech to arouse suspicion, he will be accepted in any group’s midst as a matter of course, unquestioned. Should he draw attention to himself, matters change, granting another saving throw for each eligible target. A saving throw only applies if the infiltrated group has members of equal or higher level than the philosopher, otherwise acceptance will be automatic. Normally, each target with the required level is allowed a saving throw, though in those rare cases where that might be impractical (due to too many eligible targets) the GM can decide to just make one roll for the target group.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 6,
+      "School": "–",
+      "Components": "M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "sight"
+    },
+    "publisher": "Vortex Verlag",
+    "book": "The Straight Way Lost"
+  },
+  {
+    "name": "Accursed Act",
+    "description": "1st-level enchantment Casting Time: 1 action Range: 60 feet Components: V, S, M (incense or a black candle) Duration: Concentration, up to 1 minute Lighting a candle, you speak dark curses in a lost tongue, directed at one creature you can see within range. That creature must make a Wisdom saving throw or be cursed for the duration. While cursed, the creature takes psychic damage once per turn equal to 1d8 + your spellcasting ability modifier whenever it attacks or casts a spell. If the target doesn’t attack or cast a spell on its turn, it can repeat its saving throw at the end of its turn, ending the effect on a success. A remove curse spell ends this curse early. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you deal an additional 1d8 psychic damage for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 1,
+      "School": "enchantment",
+      "Expansion": 26275,
+      "Components": "V, S, M",
+      "Damage Type": "psychic",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Mage Hand Press",
+    "book": "Valda's Spire of Secrets"
+  },
+  {
+    "name": "Acid Arrow",
+    "description": "2nd level evocation Casting Time: 1 action Range: 90 feet Components: V, S, M (Powdered rhubarb leaf and an adder's stomach) Duration: Instantaneous Classes: Wizard A shimmering green arrow streaks toward a target within range and bursts in a spray of acid. Make a ranged spell attack against the target. On a hit, the target takes 4d4 acid damage immediately and 2d4 acid damage at the end of its next turn. On a miss, the arrow splashes the target with acid for half as much of the initial damage and no damage at the end of its next turn. At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage (both initial and later) increases by 1d4 for each slot level above 2nd.",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Acid Arrow",
+      "Level": 2,
+      "Range": "90 feet",
+      "Damage": "4d4",
+      "School": "Evocation",
+      "Target": "A target within range",
+      "Classes": "Wizard",
+      "Duration": "Instantaneous",
+      "Material": "Powdered rhubarb leaf and an adder's stomach",
+      "data-List": "false",
+      "Components": "V S M",
+      "Damage Type": "Acid",
+      "Casting Time": "1 action",
+      "Spell Attack": "Ranged",
+      "data-CastNum": 2,
+      "data-RangeNum": 90,
+      "data-DurationNum": 0,
+      "data-description": "A shimmering green arrow streaks toward a target within range and bursts in a spray of acid. Make a ranged spell attack against the target. On a hit, the target takes 4d4 acid damage immediately and 2d4 acid damage at the end of its next turn. On a miss, the arrow splashes the target with acid for half as much of the initial damage and no damage at the end of its next turn.",
+      "Higher Spell Slot Die": "d4",
+      "Higher Spell Slot Desc": "When you cast this spell using a spell slot of 3rd level or higher, the damage (both initial and later) increases by 1d4 for each slot level above 2nd.",
+      "Higher Spell Slot Dice": 1,
+      "data-RangeAoe": "90 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Free Basic Rules (2014)"
+  },
+  {
+    "name": "Acid Barb",
+    "description": "You launch bolt of acid at an object or creature within range. On a hit, the target takes 1d4 acid damage. At the beginning of your next turn the target takes an additional 1d4 acid damage. Damage dealt with this spell against an object is doubled. Both the initial and secondary damage increase by 1d4 when you reach 5th level (2d4/2d4), 11th level (3d4/3d4), and 17th level (4d4/4d4).",
+    "properties": {
+      "Category": "Spells",
+      "Level": 0,
+      "School": "conjuration",
+      "Components": "V, S",
+      "Damage Type": "acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "This Mind of Mine",
+    "book": "Gathering Magic - Mystical Archives"
+  },
+  {
+    "name": "Acid Burn",
+    "description": "You magically produce a spray of acidic formula in a 15-foot cone in front of you. All creatures in the cone must succeed on a Dexterity saving throw or take 1d6 acid damage. This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 0,
+      "School": "Evocation",
+      "Expansion": 29025,
+      "Components": "V, S",
+      "Damage Type": "acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self (15 ft ▽)"
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Sebastian Crowe’s Guide to Drakkenheim - Expansion Rules"
+  },
+  {
+    "name": "Acid Gate",
+    "description": "You create a portal of swirling, acidic green vapor in an unoccupied space you can see. This portal connects with a target destination within 100 miles that you are personally familiar with and have seen with your own eyes, such as your wizard’s tower or an inn you have stayed at. You and up to three creatures of your choice can enter the portal and pass through it, arriving at the target destination (or within 10 feet of it, if it is currently occupied). If the target destination doesn’t exist or is inaccessible, the spell automatically fails and the gate doesn’t form. Any creature that tries to move through the gate, other than those selected by you when the spell was cast, takes 10d6 acid damage and is teleported 1d100 × 10 feet in a random, horizontal direction. If the creature makes a successful Intelligence saving throw, it can’t be teleported by this portal, but it still takes acid damage when it enters the acid-filled portal and every time it ends its turn in contact with it. At Higher Levels. When you cast this spell using a spell slot of 8th level or higher, you can allow one additional creature to use the gate for each slot level above 7th.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 7,
+      "School": "Conjuration (alkemancy)",
+      "Expansion": 5764,
+      "Components": "V, S, M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Acid Gate",
+    "description": "7th-Level Conjuration Casting Time: 1 action Range: 60 feet Components: V, S, M (a vial of acid and a polished silver mirror worth 125 gp) Duration: Concentration, up to 1 minute You create a portal of swirling, acidic green vapor in an unoccupied space you can see. This portal connects with a target destination within 100 miles that you are personally familiar with and have seen with your own eyes, such as your wizard’s tower or an inn you have stayed at. You and up to three creatures of your choice can enter the portal and pass through it, arriving at the target destination (or within 10 feet of it, if it is currently occupied). If the target destination doesn’t exist or is inaccessible, the spell automatically fails and the gate doesn’t form.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 7,
+      "School": "conjuration",
+      "Components": "V, S, M",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Acid Rain",
+    "description": "You unleash a storm of swirling acid in a cylinder 20 feet wide and 30 feet high, centered on a point you can see. The area is heavily obscured by the driving acidfall. A creature that starts its turn in the area or that enters the area for the first time on its turn takes 6d6 acid damage, or half as much damage if it makes a successful Dexterity saving throw. A creature takes half as much damage from the acid (as if it had made a successful saving throw) at the start of its first turn after leaving the affected area. At Higher Levels. When you cast this spell using a spell slot of 6th level or higher, the damage increases by 1d6 for each slot level above 5th.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 5,
+      "School": "Conjuration (alkemancy)",
+      "Expansion": 5764,
+      "Components": "V, S, M",
+      "Damage Type": "Acid",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Acid Rain",
+    "description": "You adjust the location of an ally to a better tactical position. You move one willing creature 5 feet. This movement does not provoke opportunity attacks. The creature moves bodily through the intervening space (as opposed to teleporting or gating), so there can be no physical blockage (wall, door) between them. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target an additional willing creature for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 5,
+      "School": "Conjuration (Elemental)",
+      "Components": "V S M",
+      "Damage Type": "Acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "150 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Midgard Heroes Handbook"
+  },
+  {
+    "name": "Acid Rain",
+    "description": "With a gentle patter, corrosive raindrops build to an acidic deluge in a 20-foot-radius, 60-foot-tall cylinder , centred on a point within range. When the rain begins, each creature in the area must make a Dexterity saving throw , taking 4d6 acid damage on failure or half as much damage on a success. For the duration, a creature must also make this saving throw when it enters the spell’s area for the first time on its turn or ends its turn there. At Higher Levels. When you cast this spell using a spell slot of 4th level or higher, the acid damage increases by 1d6 for each slot level above 3rd.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "conjuration",
+      "Expansion": 23695,
+      "Components": "V, S, M",
+      "Damage Type": "acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "90 ft (20 ft, ○)"
+    },
+    "publisher": "Loot Tavern",
+    "book": "Heliana's Guide to Monster Hunting - Compendium"
+  },
+  {
+    "name": "Acid Rain",
+    "description": "5th-Level Conjuration Casting Time: 1 action Range: 150 feet Components: V, S, M (a drop of acid) Duration: Concentration, up to 1 minute You unleash a storm of swirling acid in a cylinder 20 feet wide and 30 feet high, centered on a point you can see. The area is heavily obscured by the driving acid fall. A creature that starts its turn in the area or that enters the area for the first time on its turn takes 6d6 acid damage, or half as much damage if it makes a successful Dexterity saving throw. A creature takes half as much damage from the acid (as if it had made a successful saving throw) at the start of its first turn after leaving the affected area. At Higher Levels. When you cast this spell using a spell slot of 6th level or higher, the damage increases by 1d6 for each slot level above 5th.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 5,
+      "School": "conjuration",
+      "Components": "V, S, M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "150 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Acid Rain",
+    "description": "3rd-level conjuration Casting Time: 1 action Range: 90 feet (20-foot-radius, 60-foot-tall cylinder) Components: V, S, M (a drop of acid) Duration: Concentration, up to 1 minute Class: Druid, Sorcerer, Warlock, Wizard With a gentle patter, corrosive raindrops build to an acidic deluge in a 20-foot-radius, 60-foot-tall cylinder , centred on a point within range. When the rain begins, each creature in the area must make a Dexterity saving throw , taking 4d6 acid damage on failure or half as much damage on a success. For the duration, a creature must also make this saving throw when it enters the spell’s area for the first time on its turn or ends its turn there. At Higher Levels. When you cast this spell using a spell slot of 4th level or higher, the acid damage increases by 1d6 for each slot level above 3rd.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 3,
+      "School": "conjuration",
+      "Components": "V, S, M",
+      "Damage Type": "acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "90 ft (20 ft, ○)"
+    },
+    "publisher": "Loot Tavern",
+    "book": "Motes of the Divine"
+  },
+  {
+    "name": "Acid Rain",
+    "description": "3rd-level conjuration Casting Time: 1 action Range: 90 feet (20-foot-radius, 60-foot-tall cylinder) Components: V, S, M (a drop of acid) Duration: Concentration, up to 1 minute Class: Druid, Sorcerer, Warlock, Wizard With a gentle patter, corrosive raindrops build to an acidic deluge in a 20-foot-radius, 60-foot-tall cylinder , centred on a point within range. When the rain begins, each creature in the area must make a Dexterity saving throw , taking 4d6 acid damage on failure or half as much damage on a success. For the duration, a creature must also make this saving throw when it enters the spell’s area for the first time on its turn or ends its turn there. At Higher Levels. When you cast this spell using a spell slot of 4th level or higher, the acid damage increases by 1d6 for each slot level above 3rd.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "conjuration",
+      "Expansion": 26720,
+      "Casting Time": "1 action"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Acid Rain",
+    "description": "Until the spell ends, acid rain falls in a 40-foot-tall cylinder with a 40-foot radius centered on a point you choose within range. The area is lightly obscured, and exposed flames in the area are doused. Chemical pools accumulate on the ground in the area, making it difficult terrain. When a creature enters the spell's area for the first time on a turn or starts its turn there, it takes 3d6 acid damage and must make a Dexterity saving throw. On a failed save, it falls prone in the pools, taking an additional 3d6 acid damage. At Higher Levels. When you cast this spell using a spell slot of 6th level or higher, the acid damage increases by 1d6 for each slot level above 5th.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 5,
+      "School": "conjuration",
+      "Expansion": 29025,
+      "Components": "V, S, M",
+      "Damage Type": "acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "150 feet"
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Sebastian Crowe’s Guide to Drakkenheim - Expansion Rules"
+  },
+  {
+    "name": "Acid Splash",
+    "description": "Conjuration Cantrip Casting Time: 1 action Range: 60 feet Components: V, S Duration: Instantaneous You hurl a bubble of acid. Choose one creature you can see within range, or choose two creatures you can see within range that are within 5 feet of each other. A target must succeed on a Dexterity saving throw or take 1d6 acid damage. This spell's damage increase by 1d6 when you reach 5th level (2d6), 11th (3d6), and 17th level (4d6).",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Acid Splash",
+      "Save": "Dexterity",
+      "Level": 0,
+      "School": "Conjuration",
+      "Components": "V S",
+      "Damage Type": "Acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Essentials Kit"
+  },
+  {
+    "name": "Acid Splash",
+    "description": "cantrip conjuration Casting Time: 1 action Range: 60 feet Components: V, S Duration: Instantaneous Classes: Sorcerer , Wizard You hurl a bubble of acid. Choose one creature within range, or choose two creatures within range that are within 5 feet of each other. A target must succeed on a Dexterity saving throw or take 1d6 acid damage. This spell's damage increases by 1d6 when you reach 5th Level (2d6), 11th level (3d6) and 17th level (4d6).",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Acid Splash",
+      "Save": "Dexterity",
+      "Level": 0,
+      "Range": "60 feet",
+      "Damage": "1d6",
+      "School": "Conjuration",
+      "Target": "One creature within range or two creatures within range that are within 5 feet of each other",
+      "Classes": "Artificer, Sorcerer, Wizard",
+      "Duration": "Instantaneous",
+      "data-List": "false",
+      "Components": "V S",
+      "Damage Type": "Acid",
+      "Casting Time": "1 action",
+      "data-CastNum": 2,
+      "data-RangeNum": 60,
+      "data-DurationNum": 0,
+      "data-description": "You hurl a bubble of acid. Choose one creature within range, or choose two creatures within range that are within 5 feet of each other. A target must succeed on a Dexterity saving throw or take 1d6 acid damage.",
+      "data-Cantrip Scaling": "dice",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Free Basic Rules (2014)"
+  },
+  {
+    "name": "Acid Splash",
+    "description": "Conjuration Cantrip Casting Time: 1 action Range: 60 feet Components: V, S Duration: Instantaneous You hurl a bubble of acid. Choose one or two creatures you can see within range. If you choose two, they must be within 5 feet of each other. A target must succeed on a Dexterity saving throw or take 1d6 acid damage. This spell's damage increase by 1d6 when you reach 5th level (2d6), 11th (3d6), and 17th level (4d6).",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Acid Splash",
+      "Save": "Dexterity",
+      "Level": 0,
+      "School": "Conjuration",
+      "Expansion": 5,
+      "Components": "V S",
+      "Damage Type": "Acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Player's Handbook"
+  },
+  {
+    "name": "Acid Splash",
+    "description": "Evocation Cantrip (Sorcerer, Wizard) Casting Time: Action Range: 60 feet Components: V, S Duration: Instantaneous You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere . Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage . Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 0,
+      "School": "Evocation",
+      "Expansion": 32231,
+      "Components": "V S",
+      "Damage Type": "Acid",
+      "Casting Time": "Action",
+      "Name": "Acid Splash",
+      "data-RangeAoe": "60 ft (5 ft radius ○)"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Player's Handbook (2024)"
+  },
+  {
+    "name": "Acid Splash",
+    "description": "Evocation Cantrip (Sorcerer, Wizard) Casting Time: Action Range: 60 feet Components: V, S Duration: Instantaneous You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere. Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage. Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 0,
+      "Range": "60 feet",
+      "Damage": "1d6",
+      "School": "Evocation",
+      "Target": "5-foot-radius Sphere",
+      "Classes": "Sorcerer, Wizard",
+      "Duration": "Instantaneous",
+      "Expansion": 33335,
+      "data-List": "false",
+      "Components": "V S",
+      "Damage Type": "Acid",
+      "filter-Tags": "Inflict Damage, Dexterity Save, Acid Damage",
+      "Casting Time": "Action",
+      "Spell Attack": "None",
+      "filter-Level": "Cantrip",
+      "filter-Range": "Medium (60 feet or less)",
+      "filter-Ritual": "No",
+      "filter-Upcast": "Yes",
+      "filter-Duration": "Instantaneous",
+      "data-datarecords": "[{\"name\":\"Acid Splash\",\"level\":\"0\",\"payload\":\"{\\\"type\\\":\\\"Spell\\\",\\\"name\\\":\\\"Acid Splash\\\",\\\"description\\\":\\\"You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere. Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage.\\\",\\\"upcastText\\\":\\\"Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).\\\",\\\"level\\\":0,\\\"school\\\":\\\"Evocation\\\",\\\"castingTime\\\":\\\"Action\\\",\\\"range\\\":\\\"60 feet\\\",\\\"duration\\\":\\\"Instantaneous\\\",\\\"cantripScale\\\":\\\"Dice\\\",\\\"components\\\":{\\\"verbal\\\":true,\\\"somatic\\\":true},\\\"aoe\\\":{\\\"shape\\\":\\\"Sphere\\\",\\\"size\\\":\\\"5 foot radius\\\"}}\"},{\"name\":\"Acid Splash Attack\",\"parent\":\"Acid Splash\",\"payload\":\"{\\\"type\\\":\\\"Attack\\\",\\\"name\\\":\\\"Acid Splash\\\",\\\"range\\\":\\\"60 ft.\\\",\\\"description\\\":\\\"You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere.\\\",\\\"save\\\":{\\\"saveAbility\\\":\\\"Dexterity\\\",\\\"onSucceed\\\":\\\"No damage\\\"},\\\"aoe\\\":{\\\"shape\\\":\\\"Sphere\\\",\\\"size\\\":\\\"5 foot radius\\\"}}\"},{\"name\":\"Acid Splash Damage\",\"parent\":\"Acid Splash Attack\",\"payload\":\"{\\\"type\\\":\\\"Damage\\\",\\\"ability\\\":\\\"none\\\",\\\"damageType\\\":\\\"Acid\\\",\\\"diceSize\\\":\\\"d6\\\"}\"},{\"name\":\"Acid Splash Damage Upcasting 5\",\"parent\":\"Acid Splash Damage\",\"payload\":\"{\\\"type\\\":\\\"Upcasting\\\",\\\"mode\\\":\\\"Specific Character Level\\\",\\\"level\\\":5,\\\"target\\\":\\\"$.diceCount\\\",\\\"value\\\":1,\\\"changeMode\\\":\\\"Add\\\"}\"},{\"name\":\"Acid Splash Damage Upcasting 11\",\"parent\":\"Acid Splash Damage\",\"payload\":\"{\\\"type\\\":\\\"Upcasting\\\",\\\"mode\\\":\\\"Specific Character Level\\\",\\\"level\\\":11,\\\"target\\\":\\\"$.diceCount\\\",\\\"value\\\":2,\\\"changeMode\\\":\\\"Add\\\"}\"},{\"name\":\"Acid Splash Damage Upcasting 17\",\"parent\":\"Acid Splash Damage\",\"payload\":\"{\\\"type\\\":\\\"Upcasting\\\",\\\"mode\\\":\\\"Specific Character Level\\\",\\\"level\\\":17,\\\"target\\\":\\\"$.diceCount\\\",\\\"value\\\":3,\\\"changeMode\\\":\\\"Add\\\"}\"}]",
+      "filter-Components": "Verbal, Somatic",
+      "filter-Casting Time": "Action",
+      "data-Cantrip Scaling": "dice",
+      "filter-Concentration": "No",
+      "Name": "Acid Splash",
+      "data-description": "You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere. Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage.",
+      "Higher Spell Slot Desc": "Cantrip Upgrade. The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).",
+      "data-CastNum": 2,
+      "data-DurationNum": 0,
+      "data-RangeNum": 60,
+      "data-RangeAoe": "60 ft (5 ft radius ○)"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Free Basic Rules (2024)"
+  },
+  {
+    "name": "Acid Spray",
+    "description": "You spray a quick stream of acid toward a creature within range. The creature must succeed on a Dexterity saving throw or suffer 1d10 acid damage. This power’s damage increases by 1d10 when you reach 5th level (2d10), 11th level (3d10), and 17th level (4d10).",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 0,
+      "School": "Technique",
+      "Expansion": 27051,
+      "Damage Type": "acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "10 feet"
+    },
+    "publisher": "Alligator Alley Entertainment",
+    "book": "Esper Genesis Core Manual"
+  },
+  {
+    "name": "Acrid Orb",
+    "description": "You create an orb of acid gel and fling it at one creature within range. Make a ranged spell attack against the target. On a hit, the target takes 2d6 acid damage. Whether the attack hits or misses, the orb explodes. The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take 2d6 acid damage. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the exploding acid damage increases by 1d6 for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 1,
+      "School": "evocation",
+      "Expansion": 29025,
+      "Components": "V, S, M",
+      "Damage Type": "acid",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet "
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Sebastian Crowe’s Guide to Drakkenheim - Expansion Rules"
+  },
+  {
+    "name": "Action",
+    "description": "1st-level transmutation (chronomancy) Casting Time: 1 action Range: 30 feet Components: V, S, M (a shaving of licorice root) Duration: 1 round Choose a willing creature that you can see within range. During its next turn, the target gains an additional action. That action can be used only to take the Attack (one weapon attack only), Dash, Disengage, Hide, or Use an Object action.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "transmutation (chronomancy)",
+      "Expansion": 26275,
+      "Components": "V, S, M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Mage Hand Press",
+    "book": "Valda's Spire of Secrets"
+  },
+  {
+    "name": "Acumen",
+    "description": "You touch a willing creature. Once before the spell ends, the target can roll a d6 and add the result to one Wisdom check of its choice. It can roll the die before or after making the check. The spell then ends.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 0,
+      "School": "Transmutation",
+      "Expansion": 5764,
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Touch"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Acumen",
+    "description": "Transmutation Cantrip Casting Time: 1 action Range: Touch Components: V, S Duration: Concentration, up to 1 minute You touch a willing creature. Once before the spell ends, the target can roll a d6 and add the result to one Wisdom check of its choice. It can roll the die before or after making the check. The spell then ends.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 0,
+      "School": "transmutation",
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Touch"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Adjust Position",
+    "description": "You adjust the location of an ally to a better tactical position. You move one willing creature within range 5 feet. This movement does not provoke opportunity attacks. The creature moves bodily through the intervening space (as opposed to teleporting), so there can be no physical obstacle (such as a wall or a door) in the path. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target an additional willing creature for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "Transmutation",
+      "Expansion": 5764,
+      "Components": "V",
+      "Casting Time": "1 bonus action",
+      "data-RangeAoe": "30 ft."
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Adjust Position",
+    "description": "You adjust the location of an ally to a better tactical position. You move one willing creature within range 5 feet. This movement does not provoke opportunity attacks. The creature moves bodily through the intervening space (as opposed to teleporting), so there can be no physical obstacle (such as a wall or a door) in the path. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target an additional willing creature for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "transmutation",
+      "Components": "V",
+      "Casting Time": "1 bonus action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Tome of Heroes"
+  },
+  {
+    "name": "Adjust Position",
+    "description": "1st-Level Transmutation Casting Time: 1 bonus action Range: 30 feet Components: V Duration: Instantaneous You adjust the location of an ally to a better tactical position. You move one willing creature within range 5 feet. This movement does not provoke opportunity attacks. The creature moves bodily through the intervening space (as opposed to teleporting), so there can be no physical obstacle (such as a wall or a door) in the path. At Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, you can target an additional willing creature for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "transmutation",
+      "Components": "V",
+      "Casting Time": "1 bonus action",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Adjust Positioning",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "Transmutation (Battle)",
+      "Components": "V",
+      "Casting Time": "1 bonus action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Midgard Heroes Handbook"
+  },
+  {
+    "name": "Aegis",
+    "description": "You create a kinetic barrier around yourself to impair the impact from physical attacks. Until the end of your next turn, you have resistance against bludgeoning, piercing, and slashing damage dealt by weapon attacks. You also receive a +2 bonus to your Burst Save.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 0,
+      "School": "Kinesis",
+      "Expansion": 27051,
+      "Casting Time": "1 action"
+    },
+    "publisher": "Alligator Alley Entertainment",
+    "book": "Esper Genesis Core Manual"
+  },
+  {
+    "name": "Aegis of Honor",
+    "description": "1st-level abjuration Casting time: 1 reaction, which you take when a friendly creature you can see within 30 feet of you takes damage from an attack Range: 30 feet Components: v Duration: instantaneous You reach out toward the friendly target, placing a brief barrier between the target and the target’s attacker. The damage the target takes is reduced by 1d6 + your spellcasting ability modifier. If this effect reduces the damage to 0, you can turn the damage back on the attacker. Make a ranged spell attack against the attacker. On a hit, the attacker takes force damage equal to the amount of damage you reduced. At higher levels. When you cast this spell using a spell slot of 2nd level or higher, the damage the target takes is reduced by an additional 1d6 for each slot level above 1st.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "abjuration",
+      "Components": "V",
+      "Damage Type": "force",
+      "Casting Time": "1 reaction, which you take when a friendly creature you can see within 30 feet of you takes damage from an attack",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 2"
+  },
+  {
+    "name": "Aerial Alacrity",
+    "description": "2nd-level transmutation Casting Time: 1 action Range: 60 feet Components: V, S, M (a feather from a bird of prey) Duration: 10 minutes Target a willing creature you can see within range that has a flying speed (including one with a temporary or magically bestowed flying speed). That creature gains the following benefits for the duration: The target can take the Dash action as a bonus action. The target can hover. The target has advantage on Dexterity (Acrobatics) checks. The target doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 2,
+      "School": "transmutation",
+      "Expansion": 26275,
+      "Components": "V, S, M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Mage Hand Press",
+    "book": "Valda's Spire of Secrets"
+  },
+  {
+    "name": "Aether Shroud",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "School": "Conjuration",
+      "Expansion": 32048,
+      "Components": "V, S",
+      "Damage Type": "force",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Aetherial Expanse Setting Guide"
+  },
+  {
+    "name": "Aether Soul-Link",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Level": 2,
+      "School": "Necromancy",
+      "Expansion": 32048,
+      "Components": "None",
+      "Casting Time": "Reaction",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Aetherial Expanse Setting Guide"
+  },
+  {
+    "name": "Aetherial Rift",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Level": 6,
+      "School": "Conjuration",
+      "Expansion": 32048,
+      "Components": "V, S, M ",
+      "Casting Time": "1 minute",
+      "data-RangeAoe": "10 miles"
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Aetherial Expanse Setting Guide"
+  },
+  {
+    "name": "Aetheric Adaptation",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Level": 2,
+      "School": "Transmutation",
+      "Expansion": 32048,
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Touch"
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Aetherial Expanse Setting Guide"
+  },
+  {
+    "name": "Aetheric Bedlam",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 4,
+      "School": "Abjuration",
+      "Expansion": 32048,
+      "Components": "S, M",
+      "Damage Type": "psychic",
+      "Casting Time": "1 action ",
+      "data-RangeAoe": "Self (60 ft ○)"
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Aetherial Expanse Setting Guide"
+  },
+  {
+    "name": "Aetheric Communion",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "Divination",
+      "Expansion": 32048,
+      "Components": "V, S, M",
+      "Casting Time": "1 minute",
+      "data-RangeAoe": "Unlimited in the Aetherial Expanse"
+    },
+    "publisher": "Ghostfire Gaming",
+    "book": "Aetherial Expanse Setting Guide"
+  },
+  {
+    "name": "Afflict Line",
+    "description": "You invoke the darkest curses upon your victim and his or her descendants. This spell does not require that you have a clear path to your target, only that your target is within range. Your target must make a successful Wisdom saving throw or be cursed until the magic is dispelled. The victim has disadvantage on ability checks and saving throws made with the ability score that you choose when you cast the spell. In addition, the target's firstborn offspring is also targeted by the curse. The firstborn is allowed a saving throw of their own if they currently live, or they make one upon their birth if they're not yet born when the spell is cast. If the target's firstborn has already died, the curse passes to their next oldest offspring. Ritual Focus. If you expend your ritual focus, the curse becomes hereditary, passing from firstborn to firstborn for the entire length of the family's lineage until one of them successfully saves against the curse and throws off your dark magic.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 9,
+      "School": "Necromancy (Ritual; High Elven)",
+      "Components": "V S M",
+      "Casting Time": "1 hour",
+      "data-RangeAoe": "1 mile"
+    },
+    "publisher": "Kobold Press",
+    "book": "Midgard Heroes Handbook"
+  },
+  {
+    "name": "Afflict Line",
+    "description": "You invoke the darkest curses upon your victim and his or her descendants. This spell does not require that you have a clear path to your target, only that your target is within range. The target must make a successful Wisdom saving throw or be cursed until the magic is dispelled. While cursed, the victim has disadvantage on ability checks and saving throws made with the ability score that you used when you cast the spell. In addition, the target’s firstborn offspring is also targeted by the curse. That individual is allowed a saving throw of its own if it is currently alive, or it makes one upon its birth if it is not yet born when the spell is cast. If the target’s firstborn has already died, the curse passes to the target’s next oldest offspring. Ritual Focus. If you expend your ritual focus, the curse becomes hereditary, passing from firstborn to firstborn for the entire length of the family’s lineage until one of them successfully saves against the curse and throws off your dark magic.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 9,
+      "School": "Necromancy (elven ritual)",
+      "Expansion": 5764,
+      "Components": "V, S, M",
+      "Casting Time": "1 hour",
+      "data-RangeAoe": "1 mile"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Afflict Line",
+    "description": "9th-level necromancy (ritual) Casting time: 1 minute Range: 1 mile Components: v, s, m (a statuette carved in the likeness of the victim worth at least 1,250 gp) Duration: permanent; one generation You invoke the darkest curses upon your victim and its descendants. This spell doesn’t require that you have a clear path to your target, only that your target is within range. The target must make a successful wisdom saving throw or be cursed until the magic is dispelled. While cursed, the victim has disadvantage on ability checks and saving throws made with the ability score that you used when you cast the spell. In addition, the target’s firstborn offspring is also targeted by the curse. That individual is allowed a saving throw of its own if it is currently alive, or it makes one upon its birth if it is not yet born when the spell is cast. If the target’s firstborn has already died, the curse passes to the target’s next eldest offspring. Ritual focus. If you expend your ritual focus, the curse becomes hereditary, passing from firstborn to firstborn for the entire length of the family’s lineage until one of them successfully saves against the curse and throws off your dark magic.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 9,
+      "School": "necromancy (ritual)",
+      "Components": "V, S, M",
+      "Casting Time": "1 minute"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 2"
+  },
+  {
+    "name": "After Image",
+    "description": "3rd-level illusion Casting Time: 1 action Range: Self Components: V, S, M (a silver hand mirror worth 50 gp) Duration: 10 minutes You create an illusory duplicate of yourself which follows your every movement. When you are hit by an attack during the spell’s duration, roll any die. On an odd roll, the attack targets and hits the duplicate instead of you. The duplicate vanishes, reappearing after you move 10 feet or more or take the Dodge action. On an even roll, the attack targets you as normal.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "illusion",
+      "Expansion": 26275,
+      "Components": "V, S, M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Mage Hand Press",
+    "book": "Valda's Spire of Secrets"
+  },
+  {
+    "name": "Aganazzar's Scorcher",
+    "description": "2nd-Level Evocation Casting Time: 1 action Range: 30 feet Components: V, S, M (A red dragon's scale) Duration: Instantaneous A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 3d8 fire damage on a failed save, or half as much damage on a successful one. At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 2,
+      "School": "Evocation",
+      "Components": "V S M",
+      "Damage Type": "Fire",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Xanathar's Guide to Everything"
+  },
+  {
+    "name": "Aganazzar's Scorcher",
+    "description": "2nd-Level Evocation Casting Time: 1 action Range: 30 feet Components: V, S, M (A red dragon's scale) Duration: Instantaneous A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 3d8 fire damage on a failed save, or half as much damage on a successful one. At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Dexterity",
+      "Level": 2,
+      "School": "evocation",
+      "Components": "V, S, M",
+      "Damage Type": "fire",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Princes of the Apocalypse"
+  },
+  {
+    "name": "Agglutination",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Level": 0,
+      "School": "conjuration",
+      "Components": "S",
+      "Damage Type": "blood (necrotic or poison)",
+      "Casting Time": "1 bonus action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Dream Realm Storytellers",
+    "book": "Bloodpunk - A Guide to Tolia Campaign Setting"
+  },
+  {
+    "name": "Agility",
+    "description": "8th-level transmutation Casting Time: 1 action Range: Self Components: V Duration: 1 hour Until the spell ends, when you make a Dexterity check, you can replace the number you roll with a 15. Additionally, moving through any form of difficult terrain costs you no extra movement.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 8,
+      "School": "transmutation",
+      "Components": "V",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Sterling Vermin Adventuring Co.",
+    "book": "The Ultimate Adventurer's Handbook"
+  },
+  {
+    "name": "Agonizing Eternity",
+    "description": "9th-level transmutation Casting Time: 1 action Range: 60 feet Components: V, S Duration: Concentration, up to 1 minute (special) You point at a creature in range, twisting and warping its body. The target must make a Constitution saving throw or be trapped for an eternity, wracked forever with excruciating pain. The target is rendered helpless, but has no need to eat, drink, or sleep, and ceases to age. Until the spell ends, the creature is considered incapacitated. If you maintain concentration for the full duration, the spell becomes permanent. For each day the target remains in the spell, each of its ability scores decrease by 1 until all scores are reduced to 0, except for Constitution, which is held at 1. The subject is unable to heal or regenerate, and becomes completely unaware of its surroundings as it becomes incapable of comprehending anything beyond its excruciating existence. On a successful saving throw, or if the spell ends before it is made permanent, the creature instead takes 5d6 points of psychic damage, and takes a -2 penalty to attack rolls, saving throws, skill checks, and ability checks for 1 minute. This penalty is considered an Injury of Deadly IIII severity.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Constitution",
+      "Level": 9,
+      "School": "transmutation",
+      "Components": "V, S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Lone Colossus Games",
+    "book": "Injuries and Vile Deeds"
+  },
+  {
+    "name": "Agonizing Mark",
+    "description": "You choose a creature you can see within range to mark as your prey, and a jagged ray of black energy issues forth from you. Until the spell ends, each time you deal damage to the target it must make a Charisma saving throw. On a failed save, it falls prone as its body is filled with torturous agony.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "evocation",
+      "Components": "S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Margreve Player's Guide"
+  },
+  {
+    "name": "Agonizing Mark",
+    "description": "You choose a creature you can see within range to mark as your prey, and a ray of black energy issues forth from you. Until the spell ends, each time you deal damage to the target it must make a Charisma saving throw. On a failed save, it falls prone as its body is filled with torturous agony.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Charisma",
+      "Level": 1,
+      "School": "Evocation",
+      "Expansion": 5764,
+      "Components": "S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "90 ft."
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Agonizing Mark",
+    "description": "1st-Level Evocation Casting Time: 1 action Range: 90 feet Components: S Duration: Concentration, up to 1 minute You choose a creature you can see within range to mark as your prey, and a ray of black energy issues forth from you. Until the spell ends, each time you deal damage to the target it must make a Charisma saving throw. On a failed save, it falls prone as its body is filled with torturous agony.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "evocation",
+      "Components": "S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "90 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Aid",
+    "description": "2nd level abjuration Casting Time: 1 action Range: 30 feet Components: V, S, M (A tiny strip of white cloth) Duration: 8 hours Classes: Cleric , Paladin Your spell bolsters your allies with toughness and resolve. Choose up to three creatures within range. Each target's hit point maximum and current hit points increase by 5 for the duration. At Higher Levels . When you cast this spell using a spell slot of 3rd level or higher, a target's hit points increase by an additional 5 for each slot level above 2nd.",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Aid",
+      "Level": 2,
+      "Range": "30 feet",
+      "School": "Abjuration",
+      "Target": "Up to three creatures within range",
+      "Classes": "Artificer, Cleric, Paladin",
+      "Duration": "8 hours",
+      "Material": "A tiny strip of white cloth",
+      "data-List": "false",
+      "Components": "V S M",
+      "Casting Time": "1 action",
+      "data-CastNum": 2,
+      "data-RangeNum": 30,
+      "data-DurationNum": 12,
+      "data-description": "Your spell bolsters your allies with toughness and resolve. Choose up to three creatures within range. Each target’s hit point maximum and current hit points increase by 5 for the duration.",
+      "Higher Spell Slot Desc": "When you cast this spell using a spell slot of 3rd level or higher, a target’s hit points increase by an additional 5 for each slot level above 2nd.",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Free Basic Rules (2014)"
+  },
+  {
+    "name": "Aid",
+    "description": "2nd-Level Abjuration Casting Time : 1 action Rang e: 3 0 feet Components: V, S, M (A tiny strip of white cloth) Duration : 8 hours Your spell bolsters your allies with toughness and resolve. Choose up to three creatures within range. Each target’s hit point maximum and current hit points increase by 5 for the duration. At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, a target’s hit points increase by an additional 5 for each slot level above 2nd.",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Aid",
+      "Level": 2,
+      "School": "Abjuration",
+      "Expansion": 5,
+      "Components": "V S M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Player's Handbook"
+  },
+  {
+    "name": "Aid",
+    "description": "2nd-Level Abjuration Casting Time : 1 action Rang e: 3 0 feet Components: V, S, M (A tiny strip of white cloth) Duration : 8 hours Your spell bolsters your allies with toughness and resolve. Choose up to three creatures within range. Each target’s hit point maximum and current hit points increase by 5 for the duration. At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, a target’s hit points increase by an additional 5 for each slot level above 2nd.",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Aid",
+      "Level": 2,
+      "School": "Abjuration",
+      "Components": "V S M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Essentials Kit"
+  },
+  {
+    "name": "Aid",
+    "description": "Level 2 Abjuration (Bard, Cleric, Druid, Paladin, Ranger) Casting Time: Action Range: 30 feet Components: V, S, M (a strip of white cloth) Duration: 8 hours Choose up to three creatures within range. Each target’s Hit Point maximum and current Hit Points increase by 5 for the duration. Using a Higher-Level Spell Slot. Each target’s Hit Points increase by 5 for each spell slot level above 2.",
+    "properties": {
+      "Category": "Spells",
+      "School": "Abjuration",
+      "Name": "Aid",
+      "Level": 2,
+      "Casting Time": "Action",
+      "Components": "V S M"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Player's Handbook (2024)"
+  },
+  {
+    "name": "Aid",
+    "description": "Level 2 Abjuration (Bard, Cleric, Druid, Paladin, Ranger) Casting Time: Action Range: 30 feet Components: V, S, M (a strip of white cloth) Duration: 8 hours Choose up to three creatures within range. Each target’s Hit Point maximum and current Hit Points increase by 5 for the duration. Using a Higher-Level Spell Slot. Each target’s Hit Points increase by 5 for each spell slot level above 2.",
+    "properties": {
+      "Category": "Spells",
+      "School": "Abjuration",
+      "Classes": "Bard, Cleric, Druid, Paladin, Ranger",
+      "Expansion": 33335,
+      "data-List": "false",
+      "filter-Tags": "Buff, Healing",
+      "Spell Attack": "None",
+      "filter-Level": 2,
+      "filter-Range": "Close (30 feet or less)",
+      "filter-Ritual": "No",
+      "filter-Upcast": "Yes",
+      "filter-Duration": "8 hours",
+      "data-datarecords": "[{\"name\":\"Aid\",\"level\":\"2\",\"payload\":\"{\\\"type\\\":\\\"Spell\\\",\\\"name\\\":\\\"Aid\\\",\\\"description\\\":\\\"Choose up to three creatures within range. Each target's Hit Point maximum and current Hit Points increase by 5 for the duration.\\\",\\\"upcastText\\\":\\\"Using a Higher-Level Spell Slot. Each target's Hit Points increase by 5 for each spell slot level above 2.\\\",\\\"level\\\":2,\\\"school\\\":\\\"Abjuration\\\",\\\"castingTime\\\":\\\"Action\\\",\\\"range\\\":\\\"30 feet\\\",\\\"duration\\\":\\\"8 hours\\\",\\\"components\\\":{\\\"verbal\\\":true,\\\"somatic\\\":true,\\\"material\\\":true,\\\"materialDescription\\\":\\\"a strip of white cloth\\\"}}\"},{\"name\":\"Aid Condition\",\"parent\":\"Aid\",\"payload\":\"{\\\"type\\\":\\\"Condition\\\",\\\"name\\\":\\\"Aid Spell\\\",\\\"description\\\":\\\"Your Hit Point maximum and current Hit Points increase by 5 for the duration. If cast at a higher spell, increase by 5 for each spell slot level above 2.\\\"}\"},{\"name\":\"Aid Max HP Increase\",\"parent\":\"Aid Condition\",\"payload\":\"{\\\"type\\\":\\\"Hit Points\\\",\\\"calculation\\\":\\\"Modify\\\",\\\"hitpointType\\\":\\\"Maximum\\\",\\\"valueFormula\\\":{\\\"flatValue\\\":5}}\"},{\"name\":\"Aid Current HP Increase\",\"parent\":\"Aid Condition\",\"payload\":\"{\\\"type\\\":\\\"Hit Points\\\",\\\"calculation\\\":\\\"Modify\\\",\\\"hitpointType\\\":\\\"Current\\\",\\\"valueFormula\\\":{\\\"flatValue\\\":5}}\"}]",
+      "filter-Components": "Verbal, Somatic, Material",
+      "filter-Casting Time": "Action",
+      "filter-Concentration": "No",
+      "Name": "Aid",
+      "data-description": "Choose up to three creatures within range. Each target's Hit Point maximum and current Hit Points increase by 5 for the duration.",
+      "Level": 2,
+      "Casting Time": "Action",
+      "Duration": "8 hours",
+      "Range": "30 feet",
+      "Components": "V S M",
+      "Material": "a strip of white cloth",
+      "Higher Spell Slot Desc": "Using a Higher-Level Spell Slot. Each target's Hit Points increase by 5 for each spell slot level above 2.",
+      "data-CastNum": 2,
+      "data-DurationNum": 12,
+      "data-RangeNum": 30
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Free Basic Rules (2024)"
+  },
+  {
+    "name": "Air Bubble",
+    "description": "2nd-Level Conjuration Casting Time : 1 action Rang e: 60 feet Components: S Duration : 24 hours You create a spectral globe around the head of a willing creature you can see within range. The globe is filled with fresh air that lasts until the spell ends. If the creature has more than one head, the globe of air appears around only one of its heads (which is all the creature needs to avoid suffocation, assuming that all its heads share the same respiratory system). At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, you can create two additional globes of fresh air for each slot level above 2nd.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 2,
+      "School": "conjuration",
+      "Components": "S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Spelljammer - Adventures in Space"
+  },
+  {
+    "name": "Alabaster's Adaptation for the World Below",
+    "description": "I have made numerous adaptation spells, each for a different locale, but this one is the newest and so—I hope—the most reliable! Heading to the World Below to find a purple worm nest or trade with deep gnomes? Be sure to prepare accordingly! You adapt the physiology of a willing creature you touch to the dangers of the World Below, altering the creature so they can traverse the plane more safely. The spell reprograms nerves, grows a lining of lead in the skull, changes body chemistry, and more. It can also create up to three cosmetic changes determined by the caster, such as pointed ears, plaid skin, or sharp teeth. For the duration, the creature gains the following benefits: The creature gains darkvision out to a range of 120 feet and tremorsense to a range of 60 feet. The creature has advantage on Wisdom (Perception) and Dexterity (Stealth) checks. The creature gains immunity to poison damage and the poisoned condition, and resistance to psychic damage. The creature gains a climbing speed equal to its walking speed and can move up, down, and across vertical surfaces and upside down along ceilings, while leaving its hands free. The creature can sweat acid. As an action, the creature can expend a Hit Die by rolling it, (and doesn’t add its Constitution modifier). The creature takes acid damage equal to the result, and any other creatures or nonmagical objects touching it take twice that amount of acid damage. The acid evaporates after this damage is dealt. This acid instantly destroys any web it touches, such as those created by the web spell. In addition, the acid corrodes any nonmagical armor worn by the creature, which takes a permanent and cumulative −1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. However, the creature can produce this acid selectively on its body, i.e., only around its wrists and ankles. Another creature or object only takes acid damage if they are in contact with where the creature produces the acid.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 6,
+      "School": "transmutation",
+      "Components": "V, S, M",
+      "Casting Time": "1 hour",
+      "data-RangeAoe": "Touch"
+    },
+    "publisher": "MCDM Productions",
+    "book": "Arcadia Issue No. 5"
+  },
+  {
+    "name": "Alabaster's Adjacent Acquisition",
+    "description": "One of my first spells, and I believe still one of my best. Originally devised as a method to retrieve tea from my study without getting up, I’ve found that adjacent acquisition is more useful than it has any right to be. Things I have used this spell to retrieve include an enchanted tiara, a kobold egg, a half-digested book, and a stray fingerbone. One Tiny object within range teleports directly into your hand, even if that object is carried or worn by another creature. If you can’t see the object, there is a 50% chance that you conjure a different object within range by mistake, chosen by the GM. The spell is not without a sense of irony. If you attempt to conjure an object that is physically connected to another object—such as a cog within a complex machine or the deadlock off a door—there is only a 5% chance that the spell is able to break the object free of its surroundings and successfully conjure it. If you’re using the Avarice domain or Oath of Acquisitions from “Goldmonger Subclasses” in this issue, this spell makes a great addition to their spell lists as well.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "conjuration",
+      "Components": "V, S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "MCDM Productions",
+    "book": "Arcadia Issue No. 5"
+  },
+  {
+    "name": "Alarm",
+    "description": "1st level abjuration (ritual) Casting Time: 1 minute Range: 30 feet Components: V, S, M (a tiny bell and a piece of fine silver wire) Duration: 8 hours Classes: Ranger , Wizard You set an alarm against unwanted intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot cube. Until the spell ends, an alarm alerts you whenever a tiny or larger creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is mental or audible. A mental alarm alerts you with a ping in your mind if you are within 1 mile of the warded area. This ping awakens you if you are sleeping. An audible alarm produces the sound of a hand bell for 10 seconds within 60 feet.",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Alarm",
+      "Level": 1,
+      "Range": "30 feet",
+      "Ritual": "Yes",
+      "School": "Abjuration",
+      "Target": "A door, a window, or an area within range that is no larger than a 20-foot cube",
+      "Classes": "Artificer, Ranger, Wizard",
+      "Duration": "8 hours",
+      "Material": "a tiny bell and a piece of fine silver wire",
+      "data-List": "false",
+      "Components": "V S M",
+      "Casting Time": "1 minute",
+      "data-CastNum": 4,
+      "data-RangeNum": 30,
+      "data-DurationNum": 12,
+      "data-description": "You set an alarm against unwanted intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot cube. Until the spell ends, an alarm alerts you whenever a Tiny or larger creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is mental or audible.<br />A mental alarm alerts you with a ping in your mind if you are within 1 mile of the warded area. This ping awakens you if you are sleeping.<br />An audible alarm produces the sound of a hand bell for 10 seconds within 60 feet",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Free Basic Rules (2014)"
+  },
+  {
+    "name": "Alarm",
+    "description": "1st-Level Abjuration (ritual) Casting Time : 1 minute Rang e: 30 feet Components: V, S, M (a tiny bell and a piece of fine silver wire) Duration : 8 hours You set an alarm against unwanted intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot cube. Until the spell ends, an alarm alerts you whenever a Tiny or larger creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is mental or audible. A mental alarm alerts you with a ping in your mind if you are within 1 mile of the warded area. This ping awakens you if you are sleeping. An audible alarm produces the sound of a hand bell for 10 seconds within 60 feet",
+    "properties": {
+      "Category": "Spells",
+      "Name": "Alarm",
+      "Level": 1,
+      "School": "Abjuration",
+      "Expansion": 5,
+      "Components": "V S M",
+      "Casting Time": "1 minute",
+      "data-RangeAoe": "30 feet"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Player's Handbook"
+  },
+  {
+    "name": "Alarm",
+    "description": "Level 1 Abjuration (Ranger, Wizard) Casting Time: 1 minute or Ritual Range: 30 feet Components: V, S, M (a bell and silver wire) Duration: 8 hours You set an alarm against intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot Cube . Until the spell ends, an alarm alerts you whenever a creature touches or enters the warded area. When you cast the spell, you can designate creatures that won’t set off the alarm. You also choose whether the alarm is audible or mental: Audible Alarm. The alarm produces the sound of a handbell for 10 seconds within 60 feet of the warded area. Mental Alarm. You are alerted by a mental ping if you are within 1 mile of the warded area. This ping awakens you if you’re asleep.",
+    "properties": {
+      "Category": "Spells",
+      "School": "Abjuration",
+      "Name": "Alarm",
+      "Level": 1,
+      "Casting Time": "1 minute or Ritual",
+      "Components": "V S M",
+      "data-RangeAoe": "30 ft (20 ft □)"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Player's Handbook (2024)"
+  },
+  {
+    "name": "Alarm",
+    "description": "Level 1 Abjuration (Ranger, Wizard) Casting Time: 1 minute or Ritual Range: 30 feet Components: V, S, M (a bell and silver wire) Duration: 8 hours You set an alarm against intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot Cube. Until the spell ends, an alarm alerts you whenever a creature touches or enters the warded area. When you cast the spell, you can designate creatures that won’t set off the alarm. You also choose whether the alarm is audible or mental: Audible Alarm. The alarm produces the sound of a handbell for 10 seconds within 60 feet of the warded area. Mental Alarm. You are alerted by a mental ping if you are within 1 mile of the warded area. This ping awakens you if you’re asleep.",
+    "properties": {
+      "Category": "Spells",
+      "School": "Abjuration",
+      "Classes": "Ranger, Wizard",
+      "Expansion": 33335,
+      "data-List": "false",
+      "filter-Tags": "Utility",
+      "Spell Attack": "None",
+      "filter-Level": 1,
+      "filter-Range": "Close (30 feet or less)",
+      "filter-Ritual": "Yes",
+      "filter-Upcast": "No",
+      "filter-Duration": "8 hours",
+      "data-datarecords": "[{\"name\":\"Alarm\",\"level\":\"1\",\"payload\":\"{\\\"type\\\":\\\"Spell\\\",\\\"name\\\":\\\"Alarm\\\",\\\"description\\\":\\\"You set an alarm against intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot Cube. Until the spell ends, an alarm alerts you whenever a creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is audible or mental:\\\\nAudible Alarm. The alarm produces the sound of a handbell for 10 seconds within 60 feet of the warded area.\\\\nMental Alarm. You are alerted by a mental ping if you are within 1 mile of the warded area. This ping awakens you if you're asleep.\\\",\\\"level\\\":1,\\\"school\\\":\\\"Abjuration\\\",\\\"castingTime\\\":\\\"1 minute or Ritual\\\",\\\"range\\\":\\\"30 feet\\\",\\\"duration\\\":\\\"8 hours\\\",\\\"ritual\\\":true,\\\"components\\\":{\\\"verbal\\\":true,\\\"somatic\\\":true,\\\"material\\\":true,\\\"materialDescription\\\":\\\"a bell and silver wire\\\"},\\\"aoe\\\":{\\\"shape\\\":\\\"Cube\\\",\\\"size\\\":\\\"20 foot\\\"}}\"}]",
+      "filter-Components": "Verbal, Somatic, Material",
+      "filter-Casting Time": "1 min",
+      "filter-Concentration": "No",
+      "Name": "Alarm",
+      "data-description": "You set an alarm against intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot Cube. Until the spell ends, an alarm alerts you whenever a creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is audible or mental:\nAudible Alarm. The alarm produces the sound of a handbell for 10 seconds within 60 feet of the warded area.\nMental Alarm. You are alerted by a mental ping if you are within 1 mile of the warded area. This ping awakens you if you're asleep.",
+      "Level": 1,
+      "Casting Time": "1 minute or Ritual",
+      "Ritual": "Yes",
+      "Duration": "8 hours",
+      "Range": "30 feet",
+      "Components": "V S M",
+      "Material": "a bell and silver wire",
+      "data-DurationNum": 12,
+      "data-RangeNum": 30,
+      "data-RangeAoe": "30 ft (20 ft □)"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Free Basic Rules (2024)"
+  },
+  {
+    "name": "Alchemical Form",
+    "description": "You transform into an amoebic form composed of highly acidic and poisonous alchemical jelly. While in this form: you are immune to acid and poison damage and to the poisoned and stunned conditions; you have resistance to nonmagical fire, piercing, and slashing damage; you can’t speak, cast spells, use items or weapons, or manipulate objects; your gear melds into your body and reappears when the spell ends; you don't need to breathe; your speed is 20 feet; your size doesn’t change, but you can move through and between obstructions as if you were two size categories smaller; and you gain the following action: Melee Weapon Attack: spellcasting ability modifier + proficiency bonus to hit, range 5 ft., one target; Hit: 4d6 acid or poison damage (your choice), and the target must make a successful Constitution saving throw or be poisoned until the start of your next turn.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Constitution",
+      "Level": 6,
+      "School": "Transmutation (alkemancy)",
+      "Expansion": 5764,
+      "Components": "V, S, M",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Alchemical Form",
+    "description": "6th-Level Transmutation Casting Time: 1 action Range: Self Components: V, S, M (a vial of acid, poison, or alchemist’s fire) Duration: 1 minute You transform into an amoebic form composed of highly acidic and poisonous alchemical jelly. While in this form: You are immune to acid and poison damage and to the poisoned and stunned conditions. You have resistance to nonmagical fire, piercing, and slashing damage. You can’t speak, cast spells, use items or weapons, or manipulate objects. Your gear melds into your body and reappears when the spell ends. You don’t need to breathe. Your Speed is 20 feet. Your size doesn’t change, but you can move through and between obstructions as if you were two size categories smaller. You gain the following action: Melee Weapon Attack: spellcasting ability modifier + Proficiency Bonus to hit, range 5 ft., one target; Hit: 4d6 acid or poison damage (your choice), and the target must make a successful Constitution saving throw or be poisoned until the start of your next turn.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 6,
+      "School": "transmutation",
+      "Components": "V, S, M",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Ale-Dritch Blast",
+    "description": "",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Constitution",
+      "Level": 0,
+      "School": "Conjuration",
+      "Expansion": 5764,
+      "Components": "V, S",
+      "Damage Type": "Cold",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 ft."
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Ale-Dritch Blast",
+    "description": "Conjuration Cantrip Casting Time: 1 action Range: 60 feet Components: V, S Duration: Instantaneous A stream of ice-cold ale blasts from your outstretched hands toward a creature or object within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage and it must make a successful Constitution saving throw or be poisoned until the end of its next turn. A targeted creature has disadvantage on the saving throw if it has drunk any alcohol within the last hour. The damage increases when you reach higher levels: 2d8 at 5th level, 3d8 at 11th level, and 4d8 at 17th level.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Constitution",
+      "Level": 0,
+      "School": "conjuration",
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "60 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Allure",
+    "description": "You touch a willing creature. Once before the spell ends, the target can roll a d6 and add the result to one Charisma check of its choice. It can roll the die before or after making the check. The spell then ends.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 0,
+      "School": "Transmutation",
+      "Expansion": 5764,
+      "Components": "V, S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Allure",
+    "description": "Transmutation Cantrip Casting Time: 1 action Range: Touch Components: V, S Duration: Concentration, up to 1 minute You touch a willing creature. Once before the spell ends, the target can roll a d6 and add the result to one Charisma check of its choice. It can roll the die before or after making the check. The spell then ends.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 0,
+      "School": "transmutation",
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Touch"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Ally Aegis",
+    "description": "When you see an ally within range in imminent danger, you can use your reaction to protect that creature with a shield of magical force. Until the start of your next turn, your ally has a +5 bonus to AC and is immune to force damage. In addition, if your ally must make a saving throw against an enemy’s spell that deals damage, the ally takes half as much damage on a failed saving throw and no damage on a successful save. Ally aegis offers no protection, however, against psychic damage from any source. At Higher Levels. When you cast this spell using a spell slot of 7th level or higher, you can target one additional ally for each slot level above 6th.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 6,
+      "School": "Abjuration",
+      "Expansion": 5764,
+      "Components": "V, S",
+      "Casting Time": "1 reaction, which you take when your ally is hit by an attack or is targeted by a spell that deals damage other than psychic damage.",
+      "data-RangeAoe": "60 ft."
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Ally Aegis",
+    "description": "6th-Level Abjuration Casting Time: 1 reaction, which you take when your ally is hit by an attack or is targeted by a spell that deals damage other than psychic damage Range: 60 feet Components: V, S Duration: 1 round When you see an ally within range in imminent danger, you can use your reaction to protect that creature with a shield of magical force. Until the start of your next turn, your ally has a +5 bonus to AC and is immune to force damage. In addition, if your ally must make a saving throw against an enemy’s spell that deals damage, the ally takes half as much damage on a failed saving throw and no damage on a successful save. Ally aegis offers no protection, however, against psychic damage from any source. At Higher Levels. When you cast this spell using a spell slot of 7th level or higher, you can target one additional ally for each slot level above 6th.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 6,
+      "School": "abjuration",
+      "Components": "V, S",
+      "Casting Time": "1 reaction, which you take when your ally is hit by an attack or is targeted by a spell that deals damage other than psychic damage"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Alone",
+    "description": "You cause a creature within range to believe its allies have been banished to a different realm. The target must succeed on a Wisdom saving throw, or it treats its allies as if they were invisible and silenced. The affected creature cannot target, perceive, or otherwise interact with its allies for the duration of the spell. If one of its allies hits it with a melee attack, the affected creature can make another Wisdom saving throw. On a successful save, the spell ends.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 3,
+      "School": "Enchantment",
+      "Expansion": 5764,
+      "Components": "V, S",
+      "Casting Time": "1 action",
+      "data-RangeAoe": "30 ft."
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Alone",
+    "description": "3rd-Level Enchantment Casting Time: 1 action Range: 30 feet Components: V, S Duration: Concentration, up to 1 minute You cause a creature within range to believe its allies have been banished to a different realm. The target must succeed on a Wisdom saving throw, or it treats its allies as if they were invisible and silenced. The affected creature cannot target, perceive, or otherwise interact with its allies for the duration of the spell. If one of its allies hits it with a melee attack, the affected creature can make another Wisdom saving throw. On a successful save, the spell ends.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 3,
+      "School": "enchantment",
+      "Components": "V, S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  },
+  {
+    "name": "Alone",
+    "description": "You cause the target creature to believe its allies have been banished to a different realm. The target must succeed on a Wisdom saving throw or it treats its allies as if they were invisible and silenced. The affected creature cannot target, perceive, or otherwise interact with its allies for the duration of the spell. If one of its allies hits it with a melee attack, the affected creature can make another Wisdom saving throw. If it succeeds, the spell’s effects end.",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Wisdom",
+      "Level": 3,
+      "School": "enchantment",
+      "Components": "V,S",
+      "Casting Time": "1 action"
+    },
+    "publisher": "Kobold Press",
+    "book": "Midgard Worldbook"
+  },
+  {
+    "name": "Alter Appearance",
+    "description": "You bend particles in the visible spectrum to make yourself—including your clothing, armor, gear, and other belongings on your person—look different until the talent ends or until you use your action to dismiss it. You can seem 1 foot shorter or taller and can appear thin, fat, or in between. You can’t change your body type, so you must adopt a form that has the same basic arrangement of limbs. Otherwise, the extent of the illusion is up to you. The changes wrought by this power fail to hold up to physical inspection. For example, if you use this power to add a hat to your outfit, objects pass through the hat, and anyone who touches it would feel nothing or would feel your head and hair. If you use this power to appear thinner than you are, the hand of someone who reaches out to touch you would bump into you while it was seemingly still in midair. To discern that you are disguised in this way, a creature can use its action to inspect your appearance and must succeed on an Intelligence (Investigation) check against your channeling save DC.",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "Metaphase",
+      "Expansion": 27051,
+      "Casting Time": "1 action",
+      "data-RangeAoe": "Self"
+    },
+    "publisher": "Alligator Alley Entertainment",
+    "book": "Esper Genesis Core Manual"
+  },
+  {
+    "name": "Alter Arrow's Fortune",
+    "description": "1st-level divination (bard, cleric, druid, ranger, sorcerer, wizard) Casting Time : 1 reaction, when an enemy makes a ranged attack that hits Range : 100 feet Components : S Duration : Instantaneous You clap your hands, setting off a chain of tiny events that culminate in throwing off an enemy’s aim. When an enemy makes a ranged attack (weapon or spell) that hits one of your allies, this spell causes the enemy to repeat the attack roll unless the enemy makes a successful Charisma saving throw. The attack is resolved using the lower of the two rolls (effectively giving the enemy disadvantage on the attack).",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "Divination",
+      "Expansion": 11996,
+      "Components": "S",
+      "Casting Time": "1 reaction, when an enemy makes a ranged attack that hit",
+      "data-RangeAoe": "100 feet"
+    },
+    "publisher": "Kobold Press",
+    "book": "Southlands Player's Guide"
+  },
+  {
+    "name": "Alter Arrow's Fortune",
+    "description": "You clap your hands, setting off a chain of tiny events that culminate in throwing off an enemy’s aim. When an enemy makes a ranged attack with a weapon or a spell that hits one of your allies, this spell causes the enemy to reroll the attack roll unless the enemy makes a successful Charisma saving throw. The attack is resolved using the lower of the two rolls (effectively giving the enemy disadvantage on the attack).",
+    "properties": {
+      "Category": "Spells",
+      "Save": "Charisma",
+      "Level": 1,
+      "School": "Divination",
+      "Expansion": 5764,
+      "Components": "S",
+      "Casting Time": "1 reaction, which you take when an enemy makes a ranged attack that hits.",
+      "data-RangeAoe": "100 ft."
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic"
+  },
+  {
+    "name": "Alter Arrow's Fortune",
+    "description": "1st-Level Divination Casting Time: 1 reaction, which you take when an enemy makes a ranged attack that hits Range: 100 feet Components: S Duration: Instantaneous You clap your hands, setting off a chain of tiny events that culminate in throwing off an enemy’s aim. When an enemy makes a ranged attack with a weapon or a spell that hits one of your allies, this spell causes the enemy to reroll the attack roll unless the enemy makes a successful Charisma saving throw. The attack is resolved using the lower of the two rolls (effectively giving the enemy disadvantage on the attack).",
+    "properties": {
+      "Category": "Spells",
+      "Level": 1,
+      "School": "divination",
+      "Components": "S",
+      "Casting Time": "1 reaction, which you take when an enemy makes a ranged attack that hits"
+    },
+    "publisher": "Kobold Press",
+    "book": "Deep Magic Vol 1"
+  }
+]

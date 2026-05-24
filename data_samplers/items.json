@@ -1,0 +1,1172 @@
+[
+  {
+    "name": "1st Level Spell Scroll",
+    "description": "1st Level Spell Scroll Scroll, common A spell scroll bears the words of a single spell, written in a mystical cipher. If the spell is on your class’s spell list, you can read the scroll and cast its spell without providing any material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell’s normal casting time. Once the spell is cast, the words on the scroll fade, and it crumbles to dust. If the casting is interrupted, the scroll is not lost. If the spell is on your class’s spell list but of a higher level than you can normally cast, you must make an ability check using your spellcasting ability to determine whether you cast it successfully. The DC equals 10 + the spell’s level. On a success, you cast the spell; on a failure, the spell disappears from the scroll with no other effect. The level of the spell on the scroll determines the spell’s saving throw DC and attack bonus, as well as the scroll’s rarity, as shown in the Spell Scroll table. Spell Scroll Spell Level Rarity Save DC Attack Bonus 1st Common 13 +5",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Scroll",
+      "Item Rarity": "common"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "D&D Starter Set - Dragons of Stormwreck Isle Compendium"
+  },
+  {
+    "name": "2nd Level Spell Scroll",
+    "description": "2nd Level Spell Scroll Scroll, Uncommon A spell scroll bears the words of a single spell, written in a mystical cipher. If the spell is on your class’s spell list, you can read the scroll and cast its spell without providing any material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell’s normal casting time. Once the spell is cast, the words on the scroll fade, and it crumbles to dust. If the casting is interrupted, the scroll is not lost. If the spell is on your class’s spell list but of a higher level than you can normally cast, you must make an ability check using your spellcasting ability to determine whether you cast it successfully. The DC equals 10 + the spell’s level. On a success, you cast the spell; on a failure, the spell disappears from the scroll with no other effect. The level of the spell on the scroll determines the spell’s saving throw DC and attack bonus, as well as the scroll’s rarity, as shown in the Spell Scroll table. Spell Scroll Spell Level Rarity Save DC Attack Bonus 2nd Uncommon 13 +5",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Scroll",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "D&D Starter Set - Dragons of Stormwreck Isle Compendium"
+  },
+  {
+    "name": "A Revised History of the World",
+    "description": "Wondrous item, artifact Thick straps stamped with intricate sigils are buckled around the red leather cover of this massive book. The work inside is a handwritten manuscript, filled with footnotes, revisions, and corrections. The book contains a history of all significant events for the last two hundred years—and this history can be edited. A careless scratch can erase the founding of a kingdom and a quick note can change the outcome of a war. Revising history creates a new, branching timeline in which that change applies. The ripple effect of unintended consequences is significant, and changes always come with severe, unwelcome consequences: the early death of an evil king creates a power vacuum that allows a new tyrant to rise; preventing a plague leads to overpopulation and famine. If you make a revision in the timeline using this book, you remember the original timeline and the change you’ve made, but struggle to separate the two. Your Intelligence score is permanently reduced by 2 and can’t be restored by any means. Each time the book is changed, there is a 10% chance that the latest revision creates so many conflicts with previous versions that the book goes up in flames and is destroyed, and the change fails to take effect.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Wondrous item",
+      "Item Rarity": "artifact"
+    },
+    "publisher": "MCDM Productions",
+    "book": "Arcadia Issue No. 4"
+  },
+  {
+    "name": "A Trip Away Inn Tablet",
+    "description": "Wonderous Item, Uncommon These small writing tablets contain 30 pieces of parchment bound together with stitching that allows a sheet to be easily pulled out and taken. The tablets look unassuming, however anything written in it will appear in Flip's Codex exactly as it is written or drawn.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Wondrous Item",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Escape Plan Games",
+    "book": "Tavern Tales Vol 1 - A Trip Away Inn"
+  },
+  {
+    "name": "Aastrika's Crown",
+    "description": "Aastrika’s Crown Wondrous item, rare (requires attunement) Aastrika’s crown is a relic Aastrika took from her previous commander after killing him. It has been infused with a shred of her power, and it magically resizes to fit its attuned wearer. Blend with the Blaze. As an action, you can touch a Small or larger mundane flame. When you do, you take no damage from the fire, and you know the location of every Small or larger flame within 10 miles of you. As part of the action, you can teleport to an unoccupied space within 5 feet of another flame you detect. This property can be used twice, and the crown regains all expended uses daily at dawn. Fire Resistance. You have resistance to fire damage while wearing this crown. Magma Transport. You know the location of all lava pools in the Molten Enclave. While you are within 10 feet of one of these lava pools, you can use an action to teleport yourself and up to one willing creature within 10 feet of you to an unoccupied space within 10 feet of any other lava pool in the lair.",
+    "properties": {
+      "Category": "Items",
+      "Expansion": 28288,
+      "Item Type": "Wondrous Item",
+      "Item Rarity": "rare",
+      "Requires Attunement": "requires attunement"
+    },
+    "publisher": "MCDM Productions",
+    "book": "Where Evil Lives"
+  },
+  {
+    "name": "Abacus",
+    "description": "Abacus Adventuring gear Weight : 2",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Adventuring Gear"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Essentials Kit"
+  },
+  {
+    "name": "Abacus",
+    "description": "Abacus Adventuring gear Weight: 2",
+    "properties": {
+      "Category": "Items",
+      "Source": "5th Edition SRD",
+      "Weight": 2,
+      "Item Type": "Adventuring Gear",
+      "data-List": "false",
+      "data-RarityNum": 0
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Free Basic Rules (2014)"
+  },
+  {
+    "name": "Abacus",
+    "description": "Abacus Adventuring gear Weight: 2",
+    "properties": {
+      "Category": "Items",
+      "Expansion": 5,
+      "Item Type": "Adventuring Gear"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Player's Handbook"
+  },
+  {
+    "name": "Aberrant Agreement",
+    "description": "Scroll, rare This long scroll bears strange runes and seals of eldritch powers. When you use an action to present this scroll to an aberration whose Challenge Rating is equal to or less than your level, the binding powers of the scroll compel it to listen to you. You can then attempt to strike a bargain with the aberration, negotiating a service from it in exchange for a reward. The aberration is under no compulsion to strike the bargain; it is compelled only to parley long enough for you to present a bargain and allow for negotiations. If you or your allies attack or otherwise attempt to harm the aberration, the truce is broken, and the creature can act normally. If the aberration refuses the offer, it is free to take any actions it wishes. Should you and the aberration reach an agreement that is satisfactory to both parties, you must sign the agreement and have the aberration do likewise (or make its mark, if it has no form of writing). The writing on the scroll changes to reflect the terms of the agreement struck. The magic of the charter holds both you and the aberration to the agreement until its service is rendered and the reward paid, at which point the scroll blackens and crumbles to dust. An aberration’s thinking is alien to most humanoids, and vaguely worded contracts may result in unintended consequences, as the creature may have different thoughts as to how to best meet the goal. If either party breaks the bargain, that creature immediately takes 10d6 psychic damage, and the charter is destroyed, ending the contract.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Scroll",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Kobold Press",
+    "book": "Vault of Magic"
+  },
+  {
+    "name": "Aberrant Sextant",
+    "description": "Aberrant Sextant Wondrous Item, artifact (requires attunement) Like a standard sextant, this tool is an aid to navigation, using the distant horizon and the celestial bodies in the sky as reference points to establish the user’s current position. Unlike a standard sextant, however, this device can be used to travel to another plane of existence. To use an aberrant sextant, you must be attuned to it, be aboard a vehicle, such as a boat, airship, or carriage, and have an unobstructed view of the sky and the horizon. On planes without a sky or a horizon, you must have a clear view of the area around you. For instance, you cannot be in a ship’s cabin, even if you are looking out a window, but must be on the deck of the ship or in the crow’s nest. You must spend 10 minutes using the sextant to determine your location and the route to your destination. At the end of that time, you speak the name of the plane of existence you want to travel to, such as the Shadowfell or the Elemental Plane of Air, or the name of a location on your current plane of existence. A portal large enough for your vehicle and its passengers opens in front of you and remains open only long enough for the vehicle to pass through. The vehicle emerges at the desired destination, and the portal immediately closes behind you before any other creatures or vehicles can make use of it. Once the sextant is used in this manner, it can’t be used again until the next dawn. You can name a specific location on another plane of existence, such as the City of Brass on the Elemental Plane of Fire. You appear at or near that destination, at the GM’s discretion. If the specific location does not exist, you arrive at a similar area (a different area that’s visually or thematically similar to the target area) on that plane of existence. Sextant Components An aberrant sextant is made up of five main components, each a powerful magic item in its own right that functions if it is detached from the sextant. If any component is removed from the sextant, the sextant becomes unusable until all the separated parts are reinstalled. Detaching a component or reinstalling one takes 1 minute of work. Being able to use a detached component requires attunement, and the creature attuned to the component must hold the item to make use of its features. Index Mirror. When it is attached to the sextant, this mirror catches the reflection of the celestial body being used to determine the vessel’s position. If you are attuned to the index mirror separately, you have advantage on Intelligence (Nature) checks. In addition, you can use a bonus action to assume stardust form for 1 hour. In this form, your outline is hazy and you glitter like starlight, shedding dim light in a 10-foot radius. You become incorporeal, along with everything you’re wearing or carrying, and you have a walking speed of 120 feet. You have resistance to nonmagical damage, and you have advantage on Strength, Dexterity, and Constitution saving throws. You move through other creatures and objects as if their spaces were difficult terrain. If you end your turn inside an object, you take 4d10 force damage. While in stardust form, you can’t speak or manipulate objects, and any objects you are carrying or holding can’t be dropped, used, or otherwise interacted with. You can’t attack or cast spells. You can use a bonus action to end this effect early; if you do, choose one of the following effects: Each creature within 30 feet of you regains 8d10 hit points. Each creature within 30 feet of you takes 4d10 cold damage and 4d10 radiant damage. Once you use the index mirror’s stardust form feature, that feature can’t be used again until the next dawn. Horizon Mirror. When it is attached to the sextant, this mirror displays the horizon and the celestial body reflected by the index mirror. If you are attuned to the horizon mirror separately, you have advantage on skill checks using navigator’s tools. In addition, you can cast the following spells at will: arcane eye, clairvoyance, find the path, locate creature , and scrying . Eyepiece. Resembling a small telescope, the eyepiece is used to sight through when it is attached to the sextant. If you are attuned to the eyepiece separately, you have advantage on Intelligence (Investigation) checks. In addition, you can use your reaction to capture the soul of a humanoid when it dies. The soul becomes trapped within the eyepiece and remains there until you use an action to release it, after which you can capture a different soul if the opportunity presents itself. The soul can perceive its surroundings from inside the eyepiece using its own senses, but it can’t move or take actions. You can communicate telepathically with the soul. Arc. When it is attached to the sextant, the arc pivots to display the measurement of the angle between the horizon and the celestial body. If you are attuned to the arc separately, you gain a +1 bonus to Intelligence saving throws. In addition, you can cast the following spells at will: detect magic, fabricate, identify , and mending . Index Arm. When it is attached to the sextant, the index arm supports the index mirror and indicates the correct measurement of the angle on the arc. If you are attuned to the index arm separately, you have advantage on Dexterity saving throws. In addition, you can use a bonus action to cause a blade of silver starlight to spring forth from the index arm, which serves as the hilt of the weapon. The blade can take the form of a longsword, a short sword, a rapier, or a dagger (your choice), and it deals 3d6 cold damage. You are proficient with this weapon. The blade remains until you dismiss it.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Wondrous item",
+      "Item Rarity": "artifact",
+      "Requires Attunement": "requires attunement"
+    },
+    "publisher": "Kobold Press",
+    "book": "Wastes of Chaos"
+  },
+  {
+    "name": "Aboleth Orb",
+    "description": "Wondrous item, artifact (requires attunement) The orb that contains the mind of this ancient Aboleth is about 6 inches in diameter, its sides cut into strange, irregular facets, so black as to almost give off no reflection. No matter what heat is applied to it, it is constantly cold to the touch, and seems to weigh a good 20lb when held, although when stowed, it seems no heavier than 3lb. While attuned to the orb, you can use an action to try and connect with the aboleth contained within. You must succeed on a DC 15 Wisdom saving throw, or become charmed by the aboleth. All the rules of the aboleth’s Enslave ability then apply. Eons’ Knowledge: Aboleths’ knowledge is genetically shared, meaning each aboleth has access to millennia of memories and learning. While attuned to the orb, you can use an action to grant any Intelligence (Arcana, History, Nature, Religion) checks a +15 bonus. Destroying the Orb: Normal physical or magical damage will do no damage to the orb, but a disintegrate spell or a stike from a +2 magical weapon will turn it to dust. The essence of the aboleth will be returned to its plane of origin, free to enter a new body, and perhaps seek revenge.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Wondrous Item",
+      "Item Rarity": "Very Rare",
+      "Requires Attunement": "Requires Attunement"
+    },
+    "publisher": "Escape Plan Games",
+    "book": "Tavern Tales Vol 1 - A Trip Away Inn"
+  },
+  {
+    "name": "Aboleth's Armament",
+    "description": "Wondrous Item, Rare (Requires Attunement) This magic mask is carved from jade and depicts an aboleth's visage. Aberrational Mind. While wearing the mask, you can speak and understand Deep Speech and you can communicate simple ideas, emotions, and images telepathically with any creature within 60 feet that can understand a language. Probe. As a bonus action, you probe the mind of a creature you can see within 60 feet. The creature must make a DC 15 Charisma saving throw. On a failure, you learn your choice of one of the following pieces of information about the creature: Base Statistics. The creature's type, speeds, and current hit points Damage. The creature's damage immunities, resistances, and vulnerabilities Conditions & Proficiencies. The creature's condition immunities and saving throw proficiencies Ability. One significant action or trait the creature has (GM's choice) On a success, the creature is immune to this property for 24 hours.",
+    "properties": {
+      "Category": "Items",
+      "Expansion": 27827,
+      "Item Type": "Wondrous Item",
+      "Item Rarity": "Rare",
+      "Requires Attunement": "Yes"
+    },
+    "publisher": "Eventyr Games",
+    "book": "Wanderer's Guide to Enchanted Emporiums"
+  },
+  {
+    "name": "Abominable Club",
+    "description": "Melee Weapon (Club), Very Rare Damage: 1d10 bludgeoning Two-Handed, Heavy Heavy Tool: Only creatures with a STR 16 can wield this weapon. Terrorizer: You gain advantage on Intimidation rolls when you wield the club. Monster Slayer: When you hit a monstrosity, beast, aberration, or fiend with a melee weapon attack with the Abominable Club, you deal an additional 7 (2d6) bludgeoning damage. Murderous Swing: When you hit a creature with a melee weapon attack with the Abominable Club, you deal 2 (1d4) bludgeoning damage to every other enemy within 5ft of the creature. The Destroyer: On a Critical hit with a melee weapon attack with the Abominable Club you deal 11 (2d10) extra force damage. ",
+    "properties": {
+      "Category": "Items",
+      "Expansion": 29375,
+      "Item Type": "Weapon (Club)"
+    },
+    "publisher": "Lion Banner Games",
+    "book": "HellWatch Infernal Oath 5e Compendium Expansion"
+  },
+  {
+    "name": "Abracadabrus",
+    "description": "An abracadabrus is an ornate, gemstone-studded wooden chest that weighs 25 pounds while empty. Its interior compartment is a cube measuring 1½ feet on a side. The chest has 20 charges. A creature can use an action to touch the closed lid of the chest and expend 1 of the chest’s charges while naming one or more nonmagical objects (including raw materials, foodstuffs, and liquids) worth a total of 1 gp or less. The named objects magically appear in the chest, provided they can all fit inside it and the chest doesn’t contain anything else. For example, the chest can conjure a plate of strawberries, a bowl of hot soup, a flagon of water, a stuffed animal, or a bag of twenty caltrops. Food and drink conjured by the chest are delicious, and they spoil if not consumed after 24 hours. Gems and precious metals created by the chest disappear after 1 minute. The chest regains 1d20 expended charges daily at dawn. If the item’s last charge is expended, roll a d20. On a 1, the chest loses its magic (becoming an ordinary chest), and its gemstones turn to dust.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Wondrous item",
+      "Item Rarity": "Very Rare"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "(Deprecated) Rime of the Frostmaiden"
+  },
+  {
+    "name": "Abracadabrus",
+    "description": "Abracadabrus Wondrous item, very rare An abracadabrus is an ornate, gemstone-studded wooden chest that weighs 25 pounds while empty. Its interior compartment is a cube measuring 1½ feet on a side. The chest has 20 charges. A creature can use an action to touch the closed lid of the chest and expend 1 of the chest’s charges while naming one or more nonmagical objects (including raw materials, foodstuffs, and liquids) worth a total of 1 gp or less. The named objects magically appear in the chest, provided they can all fit inside it and the chest doesn’t contain anything else. For example, the chest can conjure a plate of strawberries, a bowl of hot soup, a flagon of water, a stuffed animal, or a bag of twenty caltrops. Food and drink conjured by the chest are delicious, and they spoil if not consumed after 24 hours. Gems and precious metals created by the chest disappear after 1 minute. The chest regains 1d20 expended charges daily at dawn. If the item’s last charge is expended, roll a d20. On a 1, the chest loses its magic (becoming an ordinary chest), and its gemstones turn to dust. Weight: 25",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Wondrous item",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Icewind Dale - Rime of the Frostmaiden"
+  },
+  {
+    "name": "Abramelin Oil",
+    "description": "Potion, Weird, Legendary This magical rainbow-hued oil is always stored in an organic container like a leather wine skin, goard, stitched stomach, etc. A hag that has gone to the trouble to make this oil will only use it if she is expecting something truly dangerous to attack her lair soon. The hag must be completely naked and have nothing in her hands when she pours this oil over her head to activate it, as an action. When she applies the oil to her skin she gains immunity to fire and radiant damage for the next three hours, but she will also find that it is impossible to hide as her chromatic skin is now glowing with a 10-foot radius dim illumination of shifting colors. This oil magically spreads and covers a hag once she pours it over her head. In battle her natural attacks will cause + (3) 1d6 radiant damage per successful hit and any magical attacks that cause her damage will cause a 15-foot radius explosion of (6) 1d12 radiant damage. If the hag manages to survive whatever assault forced her to use this oil then she will be vulnerable to fire and radiant damage for the next year and a day unless she manages to have a wish cast on her to negate this penalty. If a creature, other than a hag uses this oil it will permanently pit and disfigure their skin resulting in a -2 penalty to their Constitution and Charisma. The oil will otherwise work normally for them but their future vulnerability will last for the rest of their life unless cured by a wish.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Potion",
+      "Item Rarity": "Legendary"
+    },
+    "publisher": "Cruor Games",
+    "book": "The Complete Hag"
+  },
+  {
+    "name": "Absorbing Tattoo",
+    "description": "Absorbing Tattoo Wondrous item (tattoo), very rare (requires attunement ) Produced by a special needle, this magic tattoo features designs that emphasize one color. Tattoo Attunement. To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin. If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space. Damage Resistance. While the tattoo is on your skin, you have resistance to a type of damage associated with that color, as shown on the table below. The DM chooses the color or determines it randomly. d10 Damage Type Color 1 Acid Green 2 Cold Blue 3 Fire Red 4 Force White 5 Lightning Yellow 6 Necrotic Black 7 Poison Violet 8 Psychic Silver 9 Radiant Gold 10 Thunder Orange Dama ge Absorption. When you take damage of the chosen type, you can use your reaction to gain immunity against that instance of the damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can't be used again until the next dawn.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Wondrous item (tattoo)",
+      "Item Rarity": "very rare",
+      "Requires Attunement": "requires attunement"
+    },
+    "publisher": "Wizards of the Coast",
+    "book": "Tasha's Cauldron of Everything"
+  },
+  {
+    "name": "Absorption Field Emitter",
+    "description": "Absorption Field Emitter Mod (armor: light, medium, heavy, PSD), rare (requires affinity) While wearing armor with this mod, you have resistance to one damage type. The GM chooses the type or determines it randomly from the options below. The device itself disintegrates once its activated. d10 Damage Type d10 Damage Type 1 Acid 6 Necrotic 2 Cold 7 Poison 3 Fire 8 Psychic 4 Force 9 Radiant 5 Lightning 10 Thunder",
+    "properties": {
+      "Category": "Items",
+      "Expansion": 27053,
+      "Item Type": "mod",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Alligator Alley Entertainment",
+    "book": "Master Technician's Guide"
+  },
+  {
+    "name": "Abyss Warden's Axeblade",
+    "description": "Abyss Warden's Axeblade Trick weapon (longsword, battleaxe), rare Infused with otherworldly ichor, this dark blade is given to warriors of the Abyss Warden, forged from the remains of the monsters they’ve slain. The elegant and virtuous design of the weapon hides its macabre origins, mirroring the order it came from. Trick Weapon. As a bonus action, you can switch between the transformed and untransformed states of this weapon by sliding the pommel up and down on the blade. In its untransformed state, the abyss warden's axeblade is a longsword. In its transformed state, the weapon becomes a battleaxe. As part of this bonus action, you can slam the weapon down, emitting a wave of radiance centered on you. Each creature within 5 feet of you must succeed on a DC 13 Constitution saving throw or take 1d6 radiant damage. Both forms of the weapon deal an extra 1d6 radiant damage on a hit. This damage increases to 2d6 for the longsword against Medium or smaller aberrations and to 2d6 for the battleaxe against Large or larger aberrations. *Roll20 Note: Add the Abyss Warden's Battleaxe and Abyss Warden's Longsword to your character sheet for full functionality.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Melee Weapon",
+      "Item Rarity": "rare"
+    },
+    "publisher": "MonkeyDM",
+    "book": "Steinhardt's Guide to the Eldritch Hunt"
+  },
+  {
+    "name": "Abyss Warden's Battleaxe",
+    "description": "*Roll20 Note: This weapon should be added to a character sheet with the Abyss Warden's Axeblade to populate attacks in its untransformed form. Both forms of the weapon deal an extra 1d6 radiant damage on a hit. This damage increases to 2d6 for the longsword against Medium or smaller aberrations and to 2d6 for the battleaxe against Large or larger aberrations.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Melee Weapon",
+      "Properties": "Versatile",
+      "Item Rarity": "rare"
+    },
+    "publisher": "MonkeyDM",
+    "book": "Steinhardt's Guide to the Eldritch Hunt"
+  },
+  {
+    "name": "Abyss Warden's Longsword",
+    "description": "*Roll20 Note: This weapon should be added to a character sheet with the Abyss Warden's Axeblade to populate attacks in its untransformed form. Both forms of the weapon deal an extra 1d6 radiant damage on a hit. This damage increases to 2d6 for the longsword against Medium or smaller aberrations and to 2d6 for the battleaxe against Large or larger aberrations.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Melee Weapon",
+      "Properties": "Versatile",
+      "Item Rarity": "rare"
+    },
+    "publisher": "MonkeyDM",
+    "book": "Steinhardt's Guide to the Eldritch Hunt"
+  },
+  {
+    "name": "Abyssal Bane Battleaxe",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (battleaxe)",
+      "Properties": "Versatile (1d10)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Battleaxe (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (battleaxe)",
+      "Properties": "Versatile (1d10)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Battleaxe (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (battleaxe)",
+      "Properties": "Versatile (1d10)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Chakram",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Chakram)",
+      "Properties": "Light, Finesse, Thrown (range 30/90), and Thrown Versatility (1d6)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Chakram (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Chakram)",
+      "Properties": "Light, Finesse, Thrown (range 30/90), and Thrown Versatility (1d6)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Chakram (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Chakram)",
+      "Properties": "Light, Finesse, Thrown (range 30/90), and Thrown Versatility (1d6)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Claw",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Claw)",
+      "Properties": "Attached, Light",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Claw (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Claw)",
+      "Properties": "Attached, Light",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Claw (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Claw)",
+      "Properties": "Attached, Light",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Club",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (club)",
+      "Properties": "Light",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Club (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (club)",
+      "Properties": "Light",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Club (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (club)",
+      "Properties": "Light",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Dagger",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (dagger)",
+      "Properties": "Finesse, light, thrown (range 20/60)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Dagger (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (dagger)",
+      "Properties": "Finesse, light, thrown (range 20/60)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Dagger (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (dagger)",
+      "Properties": "Finesse, light, thrown (range 20/60)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Flail",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (flail)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Flail (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (flail)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Flail (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (flail)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Glaive",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (glaive)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Glaive (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (glaive)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Glaive (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (glaive)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greataxe",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greataxe)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greataxe (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greataxe)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greataxe (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greataxe)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greatclub",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greatclub)",
+      "Properties": "Two-handed",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greatclub (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greatclub)",
+      "Properties": "Two-handed",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greatclub (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greatclub)",
+      "Properties": "Two-handed",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greatsword",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greatsword)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greatsword (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greatsword)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Greatsword (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (greatsword)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Halberd",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (halberd)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Halberd (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (halberd)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Halberd (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (halberd)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Handaxe",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (handaxe)",
+      "Properties": "Light, thrown (range 20/60)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Handaxe (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (handaxe)",
+      "Properties": "Light, thrown (range 20/60)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Handaxe (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (handaxe)",
+      "Properties": "Light, thrown (range 20/60)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Javelin",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (javelin)",
+      "Properties": "Thrown (range 30/120)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Javelin (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (javelin)",
+      "Properties": "Thrown (range 30/120)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Javelin (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (javelin)",
+      "Properties": "Thrown (range 30/120)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Knuckle Duster",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Knuckle duster)",
+      "Properties": "Attached, Light, and Pugilist",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Knuckle Duster (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Knuckle duster)",
+      "Properties": "Attached, Light, and Pugilist",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Knuckle Duster (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Knuckle duster)",
+      "Properties": "Attached, Light, and Pugilist",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Lance",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (lance)",
+      "Properties": "Reach, special",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Lance (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (lance)",
+      "Properties": "Reach, special",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Lance (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (lance)",
+      "Properties": "Reach, special",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Light Hammer",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (light hammer)",
+      "Properties": "Light, thrown (range 20/60)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Light Hammer (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (light hammer)",
+      "Properties": "Light, thrown (range 20/60)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Light Hammer (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (light hammer)",
+      "Properties": "Light, thrown (range 20/60)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Longsword",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (longsword)",
+      "Properties": "Versatile (1d10)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Longsword (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (longsword)",
+      "Properties": "Versatile (1d10)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Longsword (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (longsword)",
+      "Properties": "Versatile (1d10)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Mace",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (mace)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Mace (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (mace)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Mace (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (mace)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Maul",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (maul)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Maul (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (maul)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Maul (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (maul)",
+      "Properties": "Heavy, two-handed",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Morningstar",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (morningstar)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Morningstar (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (morningstar)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Morningstar (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (morningstar)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Nunchaku",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Nunchaku)",
+      "Properties": "Finesse, Versatile (1d8), Special",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Nunchaku (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Nunchaku)",
+      "Properties": "Finesse, Versatile (1d8), Special",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Nunchaku (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (Nunchaku)",
+      "Properties": "Finesse, Versatile (1d8), Special",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Pike",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (pike)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Pike (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (pike)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Pike (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (pike)",
+      "Properties": "Heavy, reach, two-handed",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Quarterstaff",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (quarterstaff)",
+      "Properties": "Versatile (1d8)",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Quarterstaff (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (quarterstaff)",
+      "Properties": "Versatile (1d8)",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Quarterstaff (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (quarterstaff)",
+      "Properties": "Versatile (1d8)",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Rapier",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (rapier)",
+      "Properties": "Finesse",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Rapier (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (rapier)",
+      "Properties": "Finesse",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Rapier (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (rapier)",
+      "Properties": "Finesse",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Scimitar",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (scimitar)",
+      "Properties": "Finesse, light",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Scimitar (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (scimitar)",
+      "Properties": "Finesse, light",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Scimitar (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (scimitar)",
+      "Properties": "Finesse, light",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Shortsword",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (shortsword)",
+      "Properties": "Finesse, light",
+      "Item Rarity": "uncommon"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Shortsword (rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (shortsword)",
+      "Properties": "Finesse, light",
+      "Item Rarity": "rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  },
+  {
+    "name": "Abyssal Bane Shortsword (very rare variant)",
+    "description": "Weapon (any melee), uncommon Component: fiend (demon) bone Fashioned of bone, stone, and demon eyes, abyssal weapons are gestated by unholy bonesmiths within the infernal depths of the Hells. Fortified by magic to prevent the brittle materials from shattering, such weapons are carved with the true name of the demon whose eyes were ‘donated’ to its conception. The power of such a weapon is linked to the number of eyes used to craft it, with each open eye representing one unexpended charge. This weapon has 2 charges and regains all expended charges daily at dawn. Bonerip. As a bonus action when you hit a target with this weapon, you can call the name of the demon to whom the eyes belonged and expend 1 charge. The weapon mobilises, boney teeth and necrotic energy ripping through the target’s defences. The target gains a permanent and cumulative -1 penalty to its AC. Its AC can’t be reduced to less than 10 + its Dexterity modifier. The target can repair its armour with enough rest (for natural armour) or at an appropriate armoursmith’s (for worn armour) at the GM’s discretion. Rare variant: You gain a +1 bonus to attack and damage rolls you make with this magic weapon. Very rare variant: You gain a +2 bonus to attack and damage rolls you make with this magic weapon.",
+    "properties": {
+      "Category": "Items",
+      "Item Type": "Weapon (shortsword)",
+      "Properties": "Finesse, light",
+      "Item Rarity": "very rare"
+    },
+    "publisher": "Loot Tavern",
+    "book": "L’Arsene’s Ledger of Treasures and Trinkets"
+  }
+]

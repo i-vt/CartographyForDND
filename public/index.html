@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cartographer's Sanctum &mdash; D&D Map Forge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Crimson+Pro:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">&#x2725;</span>
+      <div class="brand-text">
+        <div class="brand-title">Cartographer&rsquo;s Sanctum</div>
+        <div class="brand-sub">a Forge for D&amp;D Maps</div>
+      </div>
+    </div>
+    <div class="stats" id="stats">loading data&hellip;</div>
+  </header>
+
+  <main class="layout">
+    <!-- ============ CONTROLS ============ -->
+    <aside class="panel controls">
+      <h2 class="section-title">Conjuration</h2>
+
+      <label class="field">
+        <span>Biome</span>
+        <select id="biome"></select>
+      </label>
+      <p id="biomeDesc" class="biome-desc"></p>
+
+      <div class="grid-2">
+        <label class="field">
+          <span>Width</span>
+          <input id="width" type="number" min="8" max="500" value="40" />
+        </label>
+        <label class="field">
+          <span>Height</span>
+          <input id="height" type="number" min="8" max="500" value="30" />
+        </label>
+      </div>
+
+      <label class="field">
+        <span>Seed <em>(any text, blank for new)</em></span>
+        <div class="seed-row">
+          <input id="seed" type="text" placeholder="e.g. shadowmoor" />
+          <button id="newSeed" type="button" class="icon-btn" title="Roll a new seed">&#x21bb;</button>
+        </div>
+      </label>
+
+      <div class="grid-2">
+        <label class="field">
+          <span>Party Level</span>
+          <input id="partyLevel" type="number" min="1" max="20" value="3" />
+        </label>
+        <label class="field">
+          <span>Monsters</span>
+          <input id="monsterCount" type="number" min="0" max="2000" value="6" />
+        </label>
+      </div>
+
+      <div class="grid-2">
+        <label class="field">
+          <span>Items</span>
+          <input id="itemCount" type="number" min="0" max="1000" value="4" />
+        </label>
+        <label class="field">
+          <span>NPCs</span>
+          <input id="npcCount" type="number" min="0" max="500" value="3" />
+        </label>
+      </div>
+
+      <label class="field">
+        <span>Map name <em>(optional)</em></span>
+        <input id="name" type="text" placeholder="auto-generated" />
+      </label>
+
+      <button id="generate" class="primary">Forge the Map</button>
+
+      <h2 class="section-title" style="margin-top:1.5rem">Export</h2>
+      <div class="export-row">
+        <button data-format="json" class="export-btn">JSON</button>
+        <button data-format="image" class="export-btn">Image</button>
+        <button data-format="pdf"   class="export-btn">PDF</button>
+      </div>
+      <p class="hint">PDF &amp; Image include a reference appendix of all items and characters.</p>
+    </aside>
+
+    <!-- ============ MAP CANVAS ============ -->
+    <section class="panel map-panel">
+      <div class="map-header">
+        <div>
+          <h2 id="mapTitle" class="map-title">Forge a map to begin&hellip;</h2>
+          <div id="mapSub" class="map-sub">&nbsp;</div>
+        </div>
+        <div class="zoom-controls">
+          <button id="zoomOut" class="icon-btn">&minus;</button>
+          <button id="zoomIn"  class="icon-btn">+</button>
+        </div>
+      </div>
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="mapCanvas"></canvas>
+        <div id="tooltip" class="tooltip" hidden></div>
+        <div id="loading" class="loading" hidden>Conjuring terrain&hellip;</div>
+      </div>
+    </section>
+
+    <!-- ============ REFERENCES ============ -->
+    <aside class="panel refs">
+      <h2 class="section-title">References</h2>
+      <div class="refs-tabs">
+        <button class="tab active" data-tab="monsters">Monsters</button>
+        <button class="tab"        data-tab="npcs">NPCs</button>
+        <button class="tab"        data-tab="items">Items</button>
+        <button class="tab"        data-tab="pois">Places</button>
+      </div>
+      <div id="refsList" class="refs-list">
+        <p class="empty">No map yet. The vellum waits.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footnote">
+    Forged from your <code>./data</code>. Same seed yields the same map. Built on Node &amp; canvas.
+  </footer>
+
+  <script src="/mapDraw.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

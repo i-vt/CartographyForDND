@@ -1,0 +1,24 @@
+{
+  "name": "dnd-map-generator",
+  "version": "1.0.0",
+  "description": "Scriptable D&D map generator with biome-aware terrain, encounter, loot, and NPC placement. Web UI plus REST API plus CLI. Exports JSON, PNG, PDF.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "cli": "node bin/cli.js"
+  },
+  "bin": {
+    "dnd-mapgen": "./bin/cli.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "canvas": "^2.11.2",
+    "pdfkit": "^0.15.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

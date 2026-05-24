@@ -1,0 +1,16 @@
+services:
+  dnd-mapgen:
+    build: .
+    image: dnd-mapgen:latest
+    container_name: dnd-mapgen
+    ports:
+      - "3000:3000"
+    volumes:
+      # ./data is mounted so swapping source JSONs does not require a rebuild
+      - ./data:/app/data:ro
+      # exports survive container restarts
+      - ./exports:/app/exports
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    restart: unless-stopped
